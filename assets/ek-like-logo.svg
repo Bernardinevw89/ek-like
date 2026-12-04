@@ -1,23 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Ek Like logo">
-  <!-- Clean warm circular seal -->
-  <circle cx="32" cy="32" r="30" fill="#FFF9F2" stroke="#2E1F1A" stroke-width="2.2"/>
-  <circle cx="32" cy="32" r="25.5" fill="#FDF0DF" opacity="0.65"/>
-
-  <!-- Four overlapping botanical petals representing the 4 ways Ek Like helps -->
-  <!-- Top-left petal: Sage (Kuier & Kos) -->
-  <path d="M31.5 31.5C21.5 31.5 14 24.5 14 17.5C14 15.2 15.8 14 18 14C25 14 31.5 21.5 31.5 31.5Z" fill="#6E8547"/>
-  <!-- Top-right petal: Berry (Geskenke) -->
-  <path d="M32.5 31.5C32.5 21.5 39 14 46 14C48.2 14 50 15.2 50 17.5C50 24.5 42.5 31.5 32.5 31.5Z" fill="#D6657B"/>
-  <!-- Bottom-left petal: Apricot (Stryk & Herstel) -->
-  <path d="M31.5 32.5C21.5 32.5 14 39.5 14 46.5C14 48.8 15.8 50 18 50C25 50 31.5 42.5 31.5 32.5Z" fill="#E59A46"/>
-  <!-- Bottom-right petal: Sky/Slate (Ritte vir Ouers) -->
-  <path d="M32.5 32.5C32.5 42.5 39 50 46 50C48.2 50 50 48.8 50 46.5C50 39.5 42.5 32.5 32.5 32.5Z" fill="#5A8CAE"/>
-
-  <!-- Subtle organic cream cutout center badge -->
-  <circle cx="32" cy="32" r="12.2" fill="#FFF9F2"/>
-
-  <!-- Warm Espresso-Berry Heart in center ("Ek Like") -->
-  <path d="M32 39.2C32 39.2 24.4 34.4 24.4 29.2C24.4 26.8 26.2 25 28.5 25C30 25 31.3 25.8 32 27.1C32.7 25.8 34 25 35.5 25C37.8 25 39.6 26.8 39.6 29.2C39.6 34.4 32 39.2 32 39.2Z" fill="#2E1F1A"/>
-  <!-- Tiny warm berry highlight inside heart -->
-  <circle cx="28.3" cy="28.6" r="1.4" fill="#D6657B"/>
+  <!-- Warm espresso rounded crest -->
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="#2E1F1A"/>
+  <!-- Subtle warm apricot inner frame -->
+  <rect x="8" y="8" width="48" height="48" rx="13.5" stroke="#E59A46" stroke-width="1.5" stroke-opacity="0.6"/>
+  <!-- Clean E monogram -->
+  <path d="M18 20h14.5M18 32h11.5M18 44h14.5M18 20v24" stroke="#FFF9F2" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Clean L monogram -->
+  <path d="M38 20v24h10.5" stroke="#FDF0DF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dusty berry heart accent -->
+  <path d="M44.5 29.4c0 0-4.6-2.9-4.6-6.2 0-1.6 1.2-2.7 2.6-2.7.9 0 1.6.5 2 1.2.4-.7 1.1-1.2 2-1.2 1.4 0 2.6 1.1 2.6 2.7 0 3.3-4.6 6.2-4.6 6.2Z" fill="#D6657B"/>
 </svg>
