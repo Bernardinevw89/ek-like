@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bernardinevw89.github.io/ek-like/sitemap.xml
