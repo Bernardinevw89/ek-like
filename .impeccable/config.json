@@ -1,0 +1,41 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "fraunces",
+        "createdAt": "2026-12-04T09:06:00.497Z",
+        "reason": "Design review: the self-hosted soft Fraunces instance is the documented display face and pairs with Hanken Grotesk across the Ek Like brand."
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T09:06:00.520Z",
+        "reason": "Design review: only the homepage promise uses a single italic line, drawing on the script-and-display pairing in the supplied references."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html",
+          "spyskaart.html"
+        ],
+        "createdAt": "2026-12-04T09:06:00.542Z",
+        "reason": "Design review: warm paper is the documented base of the reference-led tomato, apricot, butter and pine palette on both pages."
+      }
+    ]
+  }
+}
