@@ -154,7 +154,20 @@
     <nav class="drawer-nav" aria-label="Mobiele navigasie">
       <a href="./">Tuis</a>
       <a href="./spyskaart.html" aria-current="page">Spyskaart</a>
-      <a href="./#dienste">Alle Dienste</a>
+      <div class="drawer-accordion">
+        <button type="button" class="drawer-accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="drawer-services-panel">
+          <span>Alle Dienste</span>
+          <svg class="icon drawer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="drawer-accordion-panel" id="drawer-services-panel" data-accordion-panel>
+          <div class="drawer-accordion-inner">
+            <a href="./#diens-kos"><span class="pill-dot pill-dot-sage" aria-hidden="true"></span>Kuierreëlings &amp; Kos</a>
+            <a href="./#diens-geskenke"><span class="pill-dot pill-dot-berry" aria-hidden="true"></span>Geskenke Soek</a>
+            <a href="./#diens-strykwerk"><span class="pill-dot pill-dot-apricot" aria-hidden="true"></span>Stryk- &amp; Herstelwerk</a>
+            <a href="./#diens-vervoer"><span class="pill-dot pill-dot-sky" aria-hidden="true"></span>Vervoer vir Ouer Mense</a>
+          </div>
+        </div>
+      </div>
       <a href="./#oor-my">Oor Ek Like</a>
       <a href="./#hoe-dit-werk">Hoe Dit Werk</a>
       <a href="./#kontak">Kontak</a>

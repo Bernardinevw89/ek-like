@@ -41,6 +41,19 @@
     drawer.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', closeMenu);
     });
+
+    const accordionTriggers = drawer.querySelectorAll('[data-accordion-trigger]');
+    accordionTriggers.forEach((trigger) => {
+      const panelId = trigger.getAttribute('aria-controls');
+      const panel = panelId ? document.getElementById(panelId) : null;
+      if (!panel) return;
+
+      trigger.addEventListener('click', () => {
+        const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+        trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        panel.classList.toggle('is-open', !isOpen);
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------

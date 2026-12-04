@@ -490,34 +490,74 @@ p {
   padding-block: 1rem;
 }
 
-.drawer-nav a {
+.drawer-nav a,
+.drawer-accordion-trigger {
+  width: 100%;
   padding: 0.72rem 0.95rem;
   border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
   font-weight: 700;
   font-size: 1.02rem;
+  text-align: left;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  transition: background-color 0.2s ease;
 }
 
 .drawer-nav a:hover,
-.drawer-nav a[aria-current="page"] {
+.drawer-nav a[aria-current="page"],
+.drawer-accordion-trigger:hover {
   background: var(--cream-deep);
 }
 
-.drawer-sublinks {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.5rem;
-  margin-block: 0.35rem 0.75rem;
+.drawer-chevron {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  color: var(--cocoa);
 }
 
-.drawer-sublinks a {
-  font-size: 0.86rem;
+.drawer-accordion-trigger[aria-expanded="true"] .drawer-chevron {
+  transform: rotate(180deg);
+}
+
+.drawer-accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+
+.drawer-accordion-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.drawer-accordion-inner {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding-left: 0.95rem;
+  margin-left: 0.95rem;
+  border-left: 2px solid var(--border-soft);
+}
+
+.drawer-accordion-panel.is-open .drawer-accordion-inner {
+  padding-block: 0.25rem 0.4rem;
+}
+
+.drawer-accordion-inner a {
+  justify-content: flex-start;
+  gap: 0.65rem;
+  padding: 0.58rem 0.8rem;
+  font-size: 0.94rem;
   font-weight: 600;
-  padding: 0.65rem 0.75rem;
-  background: var(--surface);
-  border: 1px solid var(--border-soft);
+  color: var(--cocoa);
+}
+
+.drawer-accordion-inner a:hover {
+  color: var(--espresso);
 }
 
 .drawer-footer {
@@ -539,8 +579,14 @@ p {
 
 .hero-grid {
   display: grid;
-  gap: clamp(2rem, 5vw, 3.5rem);
+  gap: clamp(1.5rem, 4.5vw, 3.5rem);
   align-items: center;
+}
+
+@media (max-width: 899px) {
+  .hero-visual {
+    order: -1;
+  }
 }
 
 @media (min-width: 900px) {
@@ -1727,7 +1773,7 @@ p {
 
 @media (max-width: 639px) {
   .hero {
-    padding-block: 1.5rem 2.25rem;
+    padding-block: 1.15rem 2.25rem;
   }
 
   .hero-title {
