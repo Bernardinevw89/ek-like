@@ -276,6 +276,7 @@ p {
 }
 
 .eyebrow-pill {
+  width: fit-content;
   background: var(--berry-soft);
   padding: 0.42rem 0.9rem;
   border-radius: var(--radius-pill);
@@ -755,9 +756,49 @@ p {
     height: 76px;
     font-size: 0.7rem;
   }
-  .sticker-apricot {
-    display: none;
-  }
+}
+
+/* 2x2 All-Services Editorial Hero Mosaic */
+.hero-mosaic {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding: 8px;
+  background: var(--surface);
+}
+
+.hero-mosaic-tile {
+  position: relative;
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--cream);
+  aspect-ratio: 1 / 1;
+}
+
+.hero-mosaic-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.hero-mosaic-tile:hover img {
+  transform: scale(1.05);
+}
+
+.hero-mosaic-label {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 249, 242, 0.92);
+  backdrop-filter: blur(6px);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--espresso);
+  box-shadow: 0 2px 8px rgba(46, 31, 26, 0.1);
 }
 
 .hero-sparkle {
@@ -859,6 +900,7 @@ p {
 .section-head {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 0.75rem;
   max-width: 660px;
 }
@@ -902,15 +944,17 @@ p {
   position: relative;
   display: flex;
   flex-direction: column;
-  background: var(--cream);
+  background: var(--surface);
   border-radius: var(--radius-md);
   padding: 1.15rem;
   border: 1.5px solid var(--border-soft);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .section-white .dish-card {
   background: var(--cream);
+  box-shadow: none;
 }
 
 .dish-card:hover {
@@ -1801,9 +1845,9 @@ p {
     font-size: 0.84rem;
   }
 
-  /* Keep hero visual crisp and uncluttered on small screens */
+  /* Keep hero visual crisp with all signature badges & sparkles visible on mobile */
   .hero-visual {
-    padding: 0.25rem 0;
+    padding: 0.85rem 0.4rem 1.25rem;
   }
 
   .hero-photo-frame {
@@ -1811,22 +1855,45 @@ p {
     border-width: 4px;
   }
 
-  .sticker-berry,
-  .sticker-apricot,
-  .hero-sparkle {
-    display: none;
+  .hero-sparkle-1 {
+    top: 0;
+    left: 2px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .hero-sparkle-2 {
+    bottom: 2px;
+    right: 28%;
+    width: 20px;
+    height: 20px;
   }
 
   .sticker-sage {
-    width: 78px;
-    height: 78px;
-    top: -8px;
-    right: 6px;
+    width: 76px;
+    height: 76px;
+    top: -4px;
+    right: 2px;
     padding: 0.35rem;
   }
 
   .sticker-sage .hand-note {
     font-size: 0.95rem !important;
+  }
+
+  .sticker-berry {
+    bottom: 2px;
+    left: 4px;
+    padding: 0.42rem 0.75rem;
+    font-size: 0.74rem;
+  }
+
+  .sticker-apricot {
+    display: inline-flex;
+    bottom: 22%;
+    right: -2px;
+    padding: 0.38rem 0.7rem;
+    font-size: 0.72rem;
   }
 
   /* Clean 2x2 quick-jump service grid instead of ragged wrapping */

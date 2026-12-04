@@ -226,8 +226,8 @@
       </a>
 
       <nav class="site-nav" aria-label="Hoofnavigasie">
-        <a href="#spyskaart-treffers">Kos &amp; Spyskaart</a>
         <a href="#dienste">Alle Dienste</a>
+        <a href="#spyskaart-treffers">Kos &amp; Spyskaart</a>
         <a href="#oor-my">Oor My</a>
         <a href="#hoe-dit-werk">Hoe Dit Werk</a>
         <a href="#vrae">Vrae</a>
@@ -357,19 +357,28 @@
               <use href="#i-heart" fill="currentColor" stroke="none"/>
             </svg>
 
-            <div class="hero-photo-frame">
-              <img
-                src="./assets/images/hero-feast.jpg"
-                alt="Tuisgemaakte Suid-Afrikaanse kuierkos deur Ek Like: romerige aartappelslaai met kruie, goudbruin braaibroodjies, vars Griekse slaai en kaneel-melktert"
-                width="1200"
-                height="900"
-                fetchpriority="high"
-              >
+            <div class="hero-photo-frame hero-mosaic" aria-label="Oorsig van Ek Like se vier dienste in Pretoria">
+              <a class="hero-mosaic-tile" href="#diens-kos">
+                <img src="./assets/images/service-kuier.jpg" alt="Kuierreëlings en tuisgemaakte kos" width="800" height="800" fetchpriority="high">
+                <span class="hero-mosaic-label">Kuier &amp; Kos</span>
+              </a>
+              <a class="hero-mosaic-tile" href="#diens-geskenke">
+                <img src="./assets/images/service-geskenke.jpg" alt="Persoonlike geskenke soek" width="800" height="800" fetchpriority="high">
+                <span class="hero-mosaic-label">Geskenke</span>
+              </a>
+              <a class="hero-mosaic-tile" href="#diens-strykwerk">
+                <img src="./assets/images/service-strykwerk.jpg" alt="Stryk- en klereherstelwerk" width="800" height="800" fetchpriority="high">
+                <span class="hero-mosaic-label">Stryk &amp; Herstel</span>
+              </a>
+              <a class="hero-mosaic-tile" href="#diens-vervoer">
+                <img src="./assets/images/service-vervoer.jpg" alt="Veilige vervoer vir ouer mense in Pretoria" width="800" height="800" fetchpriority="high">
+                <span class="hero-mosaic-label">Omgee-Ritte</span>
+              </a>
             </div>
 
             <div class="sticker sticker-circle sticker-sage" aria-hidden="true">
               <span class="hand-note" style="font-size: 1.1rem; color: #FFF;">Met liefde</span>
-              <span style="font-size: 0.68rem; opacity: 0.92;">TUISGEMAAK</span>
+              <span style="font-size: 0.68rem; opacity: 0.92;">VIR JOU</span>
             </div>
 
             <div class="sticker sticker-berry" aria-hidden="true">
@@ -413,115 +422,9 @@
     </div>
 
     <!-- ====================================================================
-         KUIER & KOS SHOWCASE ("Treffers vir die tafel")
+         ALL 4 SERVICES BENTO ("Vier maniere hoe ek help")
          ==================================================================== -->
-    <section class="section section-white" id="spyskaart-treffers" aria-labelledby="treffers-heading">
-      <div class="shell">
-        <div class="section-head-split reveal">
-          <div class="section-head">
-            <span class="eyebrow eyebrow-pill eyebrow-sage">Uit die kombuis</span>
-            <h2 id="treffers-heading" class="section-title">Treffers vir jou volgende kuier</h2>
-            <p class="section-sub">
-              Beplan jy ’n braai, verjaarsdag of Kersete? Kies gerus geregte hieronder om vinnig ’n WhatsApp-navraag saam te stel, of kyk na die volledige spyskaart.
-            </p>
-          </div>
-          <a class="btn btn-espresso" href="./spyskaart.html">
-            <span>Sien hele spyskaart (9 geregte)</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
-          </a>
-        </div>
-
-        <div class="dish-grid">
-          <article class="dish-card reveal">
-            <div class="dish-media dish-media-sage">
-              <span class="dish-tag dish-tag-sage">Gunsteling</span>
-              <img src="./assets/images/menu-aartappelslaai.jpg" alt="Romerige tuisgemaakte aartappelslaai met vars grasuie en pietersielie" width="800" height="800" loading="lazy">
-            </div>
-            <div class="dish-body">
-              <span class="dish-category-label">Slaai</span>
-              <h3 class="dish-title">Aartappelslaai</h3>
-              <p class="dish-desc">Romerig en ryk aan geur, vars gemaak met sag gekookte aartappels en vars tuinkruie.</p>
-              <div class="dish-foot">
-                <span class="dish-meta">Op bestelling</span>
-                <button type="button" class="dish-add-btn" data-dish="Aartappelslaai" aria-pressed="false">
-                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
-                  <span data-dish-label>Voeg by</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="dish-card reveal">
-            <div class="dish-media dish-media-apricot">
-              <span class="dish-tag">Braai-klassiek</span>
-              <img src="./assets/images/menu-braaibroodjie-klassiek.jpg" alt="Goudbruin gebraaide braaibroodjie met gesmelte cheddarkaas, ryp tamatie en uie" width="800" height="800" loading="lazy">
-            </div>
-            <div class="dish-body">
-              <span class="dish-category-label">Braaibroodjie</span>
-              <h3 class="dish-title">Tamatie, Kaas &amp; Uie</h3>
-              <p class="dish-desc">Die ware Suid-Afrikaanse klassieker, mildelik gevul en gereed vir die kole of goudbruin voorberei.</p>
-              <div class="dish-foot">
-                <span class="dish-meta">Op bestelling</span>
-                <button type="button" class="dish-add-btn" data-dish="Tamatie, kaas en uie braaibroodjies" aria-pressed="false">
-                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
-                  <span data-dish-label>Voeg by</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="dish-card reveal">
-            <div class="dish-media dish-media-sage">
-              <span class="dish-tag">Vars &amp; Bros</span>
-              <img src="./assets/images/menu-griekse-slaai.jpg" alt="Vars Griekse slaai met komkommer, kersietamaties, Kalamata-olywe en feta" width="800" height="800" loading="lazy">
-            </div>
-            <div class="dish-body">
-              <span class="dish-category-label">Slaai</span>
-              <h3 class="dish-title">Griekse Slaai</h3>
-              <p class="dish-desc">Bros komkommer, soet tamaties, Kalamata-olywe, rooi ui en romerige feta met kruie.</p>
-              <div class="dish-foot">
-                <span class="dish-meta">Op bestelling</span>
-                <button type="button" class="dish-add-btn" data-dish="Griekse slaai" aria-pressed="false">
-                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
-                  <span data-dish-label>Voeg by</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="dish-card reveal">
-            <div class="dish-media dish-media-berry">
-              <span class="dish-tag dish-tag-berry">Soet Bedekking</span>
-              <img src="./assets/images/menu-melktert.jpg" alt="Tradisionele Suid-Afrikaanse melktert met skilferkors en kaneel" width="800" height="800" loading="lazy">
-            </div>
-            <div class="dish-body">
-              <span class="dish-category-label">Soetgoed</span>
-              <h3 class="dish-title">Tradisionele Melktert</h3>
-              <p class="dish-desc">Syagtige, romerige melkvulsel in ’n bros kors met ’n geurige lagie fyn kaneel bo-oor.</p>
-              <div class="dish-foot">
-                <span class="dish-meta">Op bestelling</span>
-                <button type="button" class="dish-add-btn" data-dish="Melktert" aria-pressed="false">
-                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
-                  <span data-dish-label>Voeg by</span>
-                </button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Wavy Transition back to Cream -->
-    <div class="wave-divider" style="background: #FFFFFF;" aria-hidden="true">
-      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
-        <path fill="#FFF9F2" d="M0,28 C300,72 600,0 900,42 C1140,74 1320,24 1440,34 L1440,70 L0,70 Z"/>
-      </svg>
-    </div>
-
-    <!-- ====================================================================
-         ALL 4 SERVICES BENTO ("Waarmee kan ek jou help?")
-         ==================================================================== -->
-    <section class="section" id="dienste" aria-labelledby="dienste-heading">
+    <section class="section section-white" id="dienste" aria-labelledby="dienste-heading">
       <div class="shell">
         <div class="section-head section-head-center reveal">
           <span class="eyebrow eyebrow-pill">Vier maniere hoe ek help</span>
@@ -653,6 +556,112 @@
                 <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
                 <span>Reël ’n veilige rit</span>
               </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wavy Transition back to Cream -->
+    <div class="wave-divider" style="background: #FFFFFF;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path fill="#FFF9F2" d="M0,28 C300,72 600,0 900,42 C1140,74 1320,24 1440,34 L1440,70 L0,70 Z"/>
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         KUIER & KOS SHOWCASE ("Treffers vir die tafel")
+         ==================================================================== -->
+    <section class="section" id="spyskaart-treffers" aria-labelledby="treffers-heading">
+      <div class="shell">
+        <div class="section-head-split reveal">
+          <div class="section-head">
+            <span class="eyebrow eyebrow-pill eyebrow-sage">Uit die kombuis</span>
+            <h2 id="treffers-heading" class="section-title">Treffers vir jou volgende kuier</h2>
+            <p class="section-sub">
+              Beplan jy ’n braai, verjaarsdag of Kersete? Kies gerus geregte hieronder om vinnig ’n WhatsApp-navraag saam te stel, of kyk na die volledige spyskaart.
+            </p>
+          </div>
+          <a class="btn btn-espresso" href="./spyskaart.html">
+            <span>Sien hele spyskaart (9 geregte)</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </a>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card reveal">
+            <div class="dish-media dish-media-sage">
+              <span class="dish-tag dish-tag-sage">Gunsteling</span>
+              <img src="./assets/images/menu-aartappelslaai.jpg" alt="Romerige tuisgemaakte aartappelslaai met vars grasuie en pietersielie" width="800" height="800" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <span class="dish-category-label">Slaai</span>
+              <h3 class="dish-title">Aartappelslaai</h3>
+              <p class="dish-desc">Romerig en ryk aan geur, vars gemaak met sag gekookte aartappels en vars tuinkruie.</p>
+              <div class="dish-foot">
+                <span class="dish-meta">Op bestelling</span>
+                <button type="button" class="dish-add-btn" data-dish="Aartappelslaai" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+                  <span data-dish-label>Voeg by</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media dish-media-apricot">
+              <span class="dish-tag">Braai-klassiek</span>
+              <img src="./assets/images/menu-braaibroodjie-klassiek.jpg" alt="Goudbruin gebraaide braaibroodjie met gesmelte cheddarkaas, ryp tamatie en uie" width="800" height="800" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <span class="dish-category-label">Braaibroodjie</span>
+              <h3 class="dish-title">Tamatie, Kaas &amp; Uie</h3>
+              <p class="dish-desc">Die ware Suid-Afrikaanse klassieker, mildelik gevul en gereed vir die kole of goudbruin voorberei.</p>
+              <div class="dish-foot">
+                <span class="dish-meta">Op bestelling</span>
+                <button type="button" class="dish-add-btn" data-dish="Tamatie, kaas en uie braaibroodjies" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+                  <span data-dish-label>Voeg by</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media dish-media-sage">
+              <span class="dish-tag">Vars &amp; Bros</span>
+              <img src="./assets/images/menu-griekse-slaai.jpg" alt="Vars Griekse slaai met komkommer, kersietamaties, Kalamata-olywe en feta" width="800" height="800" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <span class="dish-category-label">Slaai</span>
+              <h3 class="dish-title">Griekse Slaai</h3>
+              <p class="dish-desc">Bros komkommer, soet tamaties, Kalamata-olywe, rooi ui en romerige feta met kruie.</p>
+              <div class="dish-foot">
+                <span class="dish-meta">Op bestelling</span>
+                <button type="button" class="dish-add-btn" data-dish="Griekse slaai" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+                  <span data-dish-label>Voeg by</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-media dish-media-berry">
+              <span class="dish-tag dish-tag-berry">Soet Bedekking</span>
+              <img src="./assets/images/menu-melktert.jpg" alt="Tradisionele Suid-Afrikaanse melktert met skilferkors en kaneel" width="800" height="800" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <span class="dish-category-label">Soetgoed</span>
+              <h3 class="dish-title">Tradisionele Melktert</h3>
+              <p class="dish-desc">Syagtige, romerige melkvulsel in ’n bros kors met ’n geurige lagie fyn kaneel bo-oor.</p>
+              <div class="dish-foot">
+                <span class="dish-meta">Op bestelling</span>
+                <button type="button" class="dish-add-btn" data-dish="Melktert" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+                  <span data-dish-label>Voeg by</span>
+                </button>
+              </div>
             </div>
           </article>
         </div>
