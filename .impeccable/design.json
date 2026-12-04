@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T08:09:59Z",
+  "title": "Design System: Ek Like",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Raspberry",
+        "tonalRamp": [
+          "oklch(15% 0.033 6.1)",
+          "oklch(26% 0.068 6.1)",
+          "oklch(38% 0.112 6.1)",
+          "oklch(50% 0.136 6.1)",
+          "oklch(62% 0.125 6.1)",
+          "oklch(74% 0.098 6.1)",
+          "oklch(85% 0.063 6.1)",
+          "oklch(95% 0.027 6.1)"
+        ]
+      },
+      "raspberry-deep": {
+        "role": "primary",
+        "displayName": "Deep Raspberry",
+        "tonalRamp": [
+          "oklch(15% 0.028 7.4)",
+          "oklch(26% 0.058 7.4)",
+          "oklch(38% 0.095 7.4)",
+          "oklch(50% 0.116 7.4)",
+          "oklch(62% 0.107 7.4)",
+          "oklch(74% 0.084 7.4)",
+          "oklch(85% 0.054 7.4)",
+          "oklch(95% 0.023 7.4)"
+        ]
+      },
+      "stoep-lilac": {
+        "role": "secondary",
+        "displayName": "Stoep Lilac",
+        "tonalRamp": [
+          "oklch(15% 0.014 307.1)",
+          "oklch(26% 0.028 307.1)",
+          "oklch(38% 0.047 307.1)",
+          "oklch(50% 0.057 307.1)",
+          "oklch(62% 0.052 307.1)",
+          "oklch(74% 0.041 307.1)",
+          "oklch(85% 0.026 307.1)",
+          "oklch(95% 0.011 307.1)"
+        ]
+      },
+      "braai-peach": {
+        "role": "secondary",
+        "displayName": "Braai Peach",
+        "tonalRamp": [
+          "oklch(15% 0.007 63.0)",
+          "oklch(26% 0.015 63.0)",
+          "oklch(38% 0.025 63.0)",
+          "oklch(50% 0.030 63.0)",
+          "oklch(62% 0.028 63.0)",
+          "oklch(74% 0.022 63.0)",
+          "oklch(85% 0.014 63.0)",
+          "oklch(95% 0.006 63.0)"
+        ]
+      },
+      "rose-pink": {
+        "role": "secondary",
+        "displayName": "Rose Pink",
+        "tonalRamp": [
+          "oklch(15% 0.008 355.7)",
+          "oklch(26% 0.016 355.7)",
+          "oklch(38% 0.026 355.7)",
+          "oklch(50% 0.032 355.7)",
+          "oklch(62% 0.030 355.7)",
+          "oklch(74% 0.023 355.7)",
+          "oklch(85% 0.015 355.7)",
+          "oklch(95% 0.006 355.7)"
+        ]
+      },
+      "soft-leaf": {
+        "role": "secondary",
+        "displayName": "Soft Leaf",
+        "tonalRamp": [
+          "oklch(15% 0.008 118.5)",
+          "oklch(26% 0.017 118.5)",
+          "oklch(38% 0.028 118.5)",
+          "oklch(50% 0.034 118.5)",
+          "oklch(62% 0.031 118.5)",
+          "oklch(74% 0.025 118.5)",
+          "oklch(85% 0.016 118.5)",
+          "oklch(95% 0.007 118.5)"
+        ]
+      },
+      "heart-coral": {
+        "role": "tertiary",
+        "displayName": "Heart Coral",
+        "tonalRamp": [
+          "oklch(15% 0.030 14.0)",
+          "oklch(26% 0.062 14.0)",
+          "oklch(38% 0.101 14.0)",
+          "oklch(50% 0.123 14.0)",
+          "oklch(62% 0.113 14.0)",
+          "oklch(74% 0.089 14.0)",
+          "oklch(85% 0.057 14.0)",
+          "oklch(95% 0.025 14.0)"
+        ]
+      },
+      "honey": {
+        "role": "tertiary",
+        "displayName": "Honey",
+        "tonalRamp": [
+          "oklch(15% 0.025 81.7)",
+          "oklch(26% 0.051 81.7)",
+          "oklch(38% 0.084 81.7)",
+          "oklch(50% 0.102 81.7)",
+          "oklch(62% 0.094 81.7)",
+          "oklch(74% 0.074 81.7)",
+          "oklch(85% 0.048 81.7)",
+          "oklch(95% 0.020 81.7)"
+        ]
+      },
+      "plum-ink": {
+        "role": "neutral",
+        "displayName": "Plum Ink",
+        "tonalRamp": [
+          "oklch(15% 0.016 322.9)",
+          "oklch(26% 0.033 322.9)",
+          "oklch(38% 0.054 322.9)",
+          "oklch(50% 0.066 322.9)",
+          "oklch(62% 0.061 322.9)",
+          "oklch(74% 0.048 322.9)",
+          "oklch(85% 0.031 322.9)",
+          "oklch(95% 0.013 322.9)"
+        ]
+      },
+      "muted-plum": {
+        "role": "neutral",
+        "displayName": "Muted Plum",
+        "tonalRamp": [
+          "oklch(15% 0.010 333.9)",
+          "oklch(26% 0.020 333.9)",
+          "oklch(38% 0.033 333.9)",
+          "oklch(50% 0.040 333.9)",
+          "oklch(62% 0.037 333.9)",
+          "oklch(74% 0.029 333.9)",
+          "oklch(85% 0.019 333.9)",
+          "oklch(95% 0.008 333.9)"
+        ]
+      },
+      "blush-paper": {
+        "role": "neutral",
+        "displayName": "Blush Paper",
+        "tonalRamp": [
+          "oklch(15% 0.003 353.1)",
+          "oklch(26% 0.006 353.1)",
+          "oklch(38% 0.010 353.1)",
+          "oklch(50% 0.012 353.1)",
+          "oklch(62% 0.011 353.1)",
+          "oklch(74% 0.008 353.1)",
+          "oklch(85% 0.005 353.1)",
+          "oklch(95% 0.002 353.1)"
+        ]
+      },
+      "warm-white": {
+        "role": "neutral",
+        "displayName": "Warm White",
+        "tonalRamp": [
+          "oklch(15% 0.002 88.6)",
+          "oklch(26% 0.003 88.6)",
+          "oklch(38% 0.005 88.6)",
+          "oklch(50% 0.006 88.6)",
+          "oklch(62% 0.006 88.6)",
+          "oklch(74% 0.005 88.6)",
+          "oklch(85% 0.003 88.6)",
+          "oklch(95% 0.001 88.6)"
+        ]
+      },
+      "pale-rule": {
+        "role": "neutral",
+        "displayName": "Pale Rule",
+        "tonalRamp": [
+          "oklch(15% 0.006 358.9)",
+          "oklch(26% 0.013 358.9)",
+          "oklch(38% 0.022 358.9)",
+          "oklch(50% 0.026 358.9)",
+          "oklch(62% 0.024 358.9)",
+          "oklch(74% 0.019 358.9)",
+          "oklch(85% 0.012 358.9)",
+          "oklch(95% 0.005 358.9)"
+        ]
+      },
+      "booking-rule": {
+        "role": "neutral",
+        "displayName": "Booking Rule",
+        "tonalRamp": [
+          "oklch(15% 0.015 327.4)",
+          "oklch(26% 0.030 327.4)",
+          "oklch(38% 0.050 327.4)",
+          "oklch(50% 0.060 327.4)",
+          "oklch(62% 0.056 327.4)",
+          "oklch(74% 0.044 327.4)",
+          "oklch(85% 0.028 327.4)",
+          "oklch(95% 0.012 327.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The two-beat opening headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Standalone section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Headings for all four service rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Service descriptions and booking details."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sentence-case action text."
+      }
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, .75, .2, 1)",
+        "purpose": "Shared easing for interactions and illustrated accents."
+      },
+      {
+        "name": "interaction-duration",
+        "value": "200ms",
+        "purpose": "Button colors, shortcut fills and enquiry arrows."
+      },
+      {
+        "name": "button-press-duration",
+        "value": "220ms",
+        "purpose": "A 2px downshift on press."
+      },
+      {
+        "name": "drawer-duration",
+        "value": "280ms",
+        "purpose": "Slide the mobile drawer in from the right."
+      },
+      {
+        "name": "service-art-duration",
+        "value": "500ms",
+        "purpose": "Rotate and scale an object on hover or keyboard focus within its service row."
+      },
+      {
+        "name": "hero-motif-easing",
+        "value": "ease-in-out",
+        "purpose": "Ease the five infinite motif animations around the still host."
+      },
+      {
+        "name": "hero-sway-food",
+        "value": "5.8s",
+        "purpose": "Food motif period with a -0.7s phase."
+      },
+      {
+        "name": "hero-sway-planning",
+        "value": "6.5s",
+        "purpose": "Planning motif period with a -2.5s phase."
+      },
+      {
+        "name": "hero-sway-gift",
+        "value": "7s",
+        "purpose": "Gift motif period with a -3.4s phase."
+      },
+      {
+        "name": "hero-sway-clothing",
+        "value": "6.2s",
+        "purpose": "Clothing motif period with a -1.2s phase."
+      },
+      {
+        "name": "hero-roll-ride",
+        "value": "7.8s",
+        "purpose": "Car motif period with a -3.6s phase."
+      },
+      {
+        "name": "hero-rays-duration",
+        "value": "900ms",
+        "purpose": "Draw the accent strokes beside the illustrated hero."
+      },
+      {
+        "name": "hero-rays-delay",
+        "value": "200ms",
+        "purpose": "Delay the one-time ray animation after page load."
+      },
+      {
+        "name": "booking-stroke-duration",
+        "value": "1300ms",
+        "purpose": "Draw the booking arrow once when the booking band enters view."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-contact-max",
+        "value": "440px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      },
+      {
+        "name": "medium-min",
+        "value": "761px"
+      },
+      {
+        "name": "medium-max",
+        "value": "1050px"
+      }
+    ],
+    "shadows": [
+      {
+        "name": "location-pill",
+        "value": "0 3px 12px #391a3d24",
+        "purpose": "Lift the location pill over the illustrated scene."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary WhatsApp enquiry",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The filled raspberry pill for asking about any service.",
+      "html": "<a class=\"ds-primary\" href=\"#kontak\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1.1-4A8.5 8.5 0 1 1 21 11.5Z\" /><path d=\"M9 8c.3-.3.8-.2 1 .2l.7 1.4c.2.4 0 .7-.3 1l-.5.4a6 6 0 0 0 3.2 2.5l.5-.7c.2-.3.6-.3.9-.2l1.5.8c.4.2.4.6.3 1-.3.8-1 1.1-1.8 1.1-2.7-.2-6.2-3.1-6.2-5.9 0-.7.2-1.2.7-1.6Z\" fill=\"currentColor\" stroke=\"none\" /></svg> Stuur ’n WhatsApp</a>",
+      "css": ".ds-primary { display: inline-flex; width: fit-content; align-items: center; justify-content: center; gap: .55rem; min-height: 3.25rem; padding: .75rem 1.2rem; border: 1px solid transparent; border-radius: 999px; background: var(--berry, #932147); color: var(--white, #fffdf8); font: 750 1rem/1.2 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease, cubic-bezier(.2, .75, .2, 1)), color .2s var(--ease, cubic-bezier(.2, .75, .2, 1)), transform .22s var(--ease, cubic-bezier(.2, .75, .2, 1)); }\n.ds-primary:hover { background: var(--berry-hover, #751735); color: var(--white, #fffdf8); }\n.ds-primary:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n.ds-primary:active { transform: translateY(2px); }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n@media (prefers-reduced-motion: reduce) { .ds-primary { transition: none; } .ds-primary:active { transform: none; } }"
+    },
+    {
+      "name": "Outline WhatsApp action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A secondary action that fits in the site header.",
+      "html": "<a class=\"ds-outline\" href=\"#kontak\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1.1-4A8.5 8.5 0 1 1 21 11.5Z\" /><path d=\"M9 8c.3-.3.8-.2 1 .2l.7 1.4c.2.4 0 .7-.3 1l-.5.4a6 6 0 0 0 3.2 2.5l.5-.7c.2-.3.6-.3.9-.2l1.5.8c.4.2.4.6.3 1-.3.8-1 1.1-1.8 1.1-2.7-.2-6.2-3.1-6.2-5.9 0-.7.2-1.2.7-1.6Z\" fill=\"currentColor\" stroke=\"none\" /></svg> WhatsApp</a>",
+      "css": ".ds-outline { display: inline-flex; width: fit-content; align-items: center; justify-content: center; gap: .55rem; min-height: 2.75rem; padding: .75rem 1.2rem; border: 1px solid var(--ink, #391a3d); border-radius: 999px; background: transparent; color: var(--ink, #391a3d); font: 750 1rem/1.2 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease, cubic-bezier(.2, .75, .2, 1)), color .2s var(--ease, cubic-bezier(.2, .75, .2, 1)), transform .22s var(--ease, cubic-bezier(.2, .75, .2, 1)); }\n.ds-outline:hover { background: var(--ink, #391a3d); color: var(--white, #fffdf8); }\n.ds-outline:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n.ds-outline:active { transform: translateY(2px); }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n@media (prefers-reduced-motion: reduce) { .ds-outline { transition: none; } .ds-outline:active { transform: none; } }"
+    },
+    {
+      "name": "Service enquiry link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "An underlined, service-specific action with an outward arrow.",
+      "html": "<a class=\"ds-text-link\" href=\"#kontak\">Vra oor ’n rit <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19 19 5M7 5h12v12\" /></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: .4rem; width: fit-content; min-height: 44px; color: var(--berry, #932147); font: 750 1rem/1.27 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }\n.ds-text-link:hover { text-decoration-thickness: 2px; }\n.ds-text-link:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-text-link .ds-icon { transition: transform .2s var(--ease, cubic-bezier(.2, .75, .2, 1)); }\n.ds-text-link:hover .ds-icon { transform: translate(2px, -2px); }\n@media (prefers-reduced-motion: reduce) { .ds-text-link .ds-icon { transition: none; } .ds-text-link:hover .ds-icon { transform: none; } }"
+    },
+    {
+      "name": "Header navigation",
+      "kind": "nav",
+      "refersTo": "header-navigation",
+      "description": "Jump links and a direct sample-menu link, with a wrapping fallback on small screens.",
+      "html": "<nav class=\"ds-header-nav\" aria-label=\"Hoofnavigasie\"> <a href=\"#dienste\">Dienste</a> <a href=\"./spyskaart.html\">Spyskaart</a> <a href=\"#oor-ek-like\">Oor my</a> <a href=\"#hoe-dit-werk\">Hoe dit werk</a> <a href=\"#kontak\">Kontak</a> </nav>",
+      "css": ".ds-header-nav { display: flex; align-items: center; justify-content: center; gap: clamp(.9rem, 3.5vw, 2.7rem); color: var(--ink, #391a3d); font: 700 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-header-nav a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; text-underline-offset: .25em; }\n.ds-header-nav a:hover, .ds-header-nav a:focus-visible { text-decoration: underline; }\n.ds-header-nav a:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n@media (max-width: 760px) { .ds-header-nav { flex-wrap: wrap; justify-content: flex-start; } }"
+    },
+    {
+      "name": "Layered host illustration",
+      "kind": "custom",
+      "refersTo": "hero-scene",
+      "description": "A still host on the page ground, framed by five service motifs. The preview shows the static fallback.",
+      "html": "<div class=\"ds-hero-media\"> <div class=\"ds-hero-scene\" role=\"img\" aria-label=\"Illustrasie van Ek Like se gasvrou, omring deur braaibroodjies en slaai, ’n kuierlys, ’n geskenk, strykgoed en ’n motor.\"> <img class=\"ds-hero-portrait\" src=\"./images/illustrasie-gasvrou.webp\" alt=\"\" width=\"768\" height=\"960\"> <img class=\"ds-hero-motif ds-hero-gift\" src=\"./images/illustrasie-geskenk.webp\" alt=\"\" width=\"381\" height=\"480\"> <img class=\"ds-hero-motif ds-hero-food\" src=\"./images/illustrasie-kuier.webp\" alt=\"\" width=\"480\" height=\"480\"> <img class=\"ds-hero-motif ds-hero-plan\" src=\"./images/illustrasie-kuierlys.webp\" alt=\"\" width=\"420\" height=\"420\"> <img class=\"ds-hero-motif ds-hero-clothing\" src=\"./images/illustrasie-strykwerk.webp\" alt=\"\" width=\"399\" height=\"480\"> <img class=\"ds-hero-motif ds-hero-ride\" src=\"./images/illustrasie-vervoer.webp\" alt=\"\" width=\"432\" height=\"480\"> </div> <svg class=\"ds-hero-rays\" aria-hidden=\"true\" viewBox=\"0 0 114 100\"><path pathLength=\"1\" d=\"M18 70 6 40M41 58l8-47M64 66l31-28M74 85l30-6\"/></svg> <div class=\"ds-hero-location\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.2\"/></svg> Pretoria, Gauteng</div> </div>",
+      "css": ".ds-hero-media { position: relative; isolation: isolate; margin-inline-end: .4rem; color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-hero-scene { position: relative; isolation: isolate; aspect-ratio: 1.25; }\n.ds-hero-portrait { position: absolute; z-index: 1; inset: auto auto 0 50%; width: 59%; height: 90%; object-fit: contain; object-position: center bottom; transform: translateX(-50%); mask-image: linear-gradient(#000 92%, transparent); }\n.ds-hero-motif { position: absolute; z-index: 2; height: auto; transform: rotate(var(--tilt)); }\n.ds-hero-gift { inset: 8% auto auto 9%; width: 19%; --tilt: -9deg; --period: 7s; --phase: -3.4s; --reach-x: 4px; --reach-y: -11px; --turn: 13deg; }\n.ds-hero-food { inset: auto auto 24% 3%; width: 35%; --tilt: -7deg; --period: 5.8s; --phase: -.7s; --reach-x: 2px; --reach-y: -18px; --turn: -6deg; }\n.ds-hero-plan { inset: 7% 3% auto auto; width: 28%; --tilt: 8deg; --period: 6.5s; --phase: -2.5s; --reach-x: -7px; --reach-y: -9px; --turn: -16deg; }\n.ds-hero-clothing { inset: auto auto 2% 11%; width: 15%; --tilt: 9deg; --period: 6.2s; --phase: -1.2s; --reach-x: 13px; --reach-y: -4px; --turn: -4deg; }\n.ds-hero-ride { inset: auto 3% 16% auto; width: 22%; --tilt: -6deg; --motion: ds-hero-roll; --period: 7.8s; --phase: -3.6s; }\n.ds-hero-rays { position: absolute; inset: -2.35rem -.35rem auto auto; width: clamp(3rem, 6.4vw, 6.1rem); transform: rotate(27deg); pointer-events: none; fill: none; stroke: var(--berry, #932147); stroke-width: 5; stroke-linecap: round; }\n.ds-hero-location { position: absolute; right: 1rem; bottom: .9rem; display: flex; align-items: center; gap: .35rem; padding: .45rem .75rem; border-radius: 999px; background: var(--white, #fffdf8); font-size: .9rem; font-weight: 750; box-shadow: 0 3px 12px #391a3d24; }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n@media (max-width: 760px) { .ds-hero-media { margin-inline-end: 0; } .ds-hero-scene { aspect-ratio: 1.32; } .ds-hero-rays { inset: -1.6rem -.2rem auto auto; } .ds-hero-location { right: .55rem; bottom: .55rem; } }\n@media (prefers-reduced-motion: no-preference) { .ds-hero-motif { animation: var(--motion, ds-hero-sway) var(--period) ease-in-out var(--phase) infinite paused; } .ds-hero-media.ds-is-playing .ds-hero-motif { animation-play-state: running; } }\n@keyframes ds-hero-sway {\n  0%, 100% { transform: rotate(var(--tilt)); }\n  42% {\n    transform: translate(var(--reach-x), var(--reach-y)) rotate(calc(var(--tilt) + var(--turn)));\n  }\n  70% {\n    transform: translate(calc(var(--reach-x) * -.25), calc(var(--reach-y) * .28)) rotate(calc(var(--tilt) + var(--turn) * -.25));\n  }\n}\n@keyframes ds-hero-roll {\n  0%, 14%, 100% { transform: rotate(var(--tilt)); }\n  52%, 65% { transform: translate(-18px, 2px) rotate(-2deg); }\n}"
+    },
+    {
+      "name": "Service shortcut strip",
+      "kind": "nav",
+      "refersTo": "service-shortcut",
+      "description": "Four ruled jump links across the desktop row and in a two-column mobile grid.",
+      "html": "<nav class=\"ds-quick-services\" aria-label=\"Spring na ’n diens\"> <a href=\"#kos\">Kuierreëlings en kos <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v16m-7-7 7 7 7-7\"/></svg></a> <a href=\"#geskenke\">Geskenke soek <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v16m-7-7 7 7 7-7\"/></svg></a> <a href=\"#strykwerk\">Stryk- en herstelwerk <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v16m-7-7 7 7 7-7\"/></svg></a> <a href=\"#vervoer\">Vervoer vir ouer mense <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v16m-7-7 7 7 7-7\"/></svg></a> </nav>",
+      "css": ".ds-quick-services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line, #e7ced5); color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-quick-services a { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 3.85rem; padding: .75rem clamp(.65rem, 2vw, 1.4rem); font-weight: 750; line-height: 1.22; text-decoration: none; transition: background-color .2s var(--ease, cubic-bezier(.2, .75, .2, 1)); color: inherit; }\n.ds-quick-services a + a { border-inline-start: 1px solid var(--line, #e7ced5); }\n.ds-quick-services a:hover { background: var(--pink, #f9dbe5); }\n.ds-quick-services a:focus-visible { outline-offset: -4px; outline: 3px solid var(--berry, #932147); }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-quick-services .ds-icon { color: var(--berry, #932147); }\n@media (max-width: 760px) { .ds-quick-services { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ds-quick-services a { min-height: 3.1rem; font-size: .93rem; } .ds-quick-services a:nth-child(3) { border-inline-start: 0; } .ds-quick-services a:nth-child(n + 3) { border-top: 1px solid var(--line, #e7ced5); } }\n@media (prefers-reduced-motion: reduce) { .ds-quick-services a { transition: none; } }"
+    },
+    {
+      "name": "Catering service row",
+      "kind": "custom",
+      "refersTo": "service-art-food",
+      "description": "An illustrated service row with a catering enquiry and sample menu link.",
+      "html": "<article class=\"ds-service-row ds-service-food\" aria-labelledby=\"kos-title\"> <div class=\"ds-service-copy\"> <h2 id=\"kos-title\">Kuierreëlings en kos</h2> <p>Van ’n verjaarsdag of Kersete tot Saterdag se braai. Ek help met die reëlings en maak slaaie, braaibroodjies en iets soets vir die tafel.</p> <p>Sê vir my wanneer julle kuier en hoeveel mense saam eet.</p> <div class=\"ds-service-actions\"> <a class=\"ds-text-link\" href=\"#kontak\">Vra oor jou kuier <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19 19 5M7 5h12v12\"/></svg></a> <a class=\"ds-text-link\" href=\"./spyskaart.html\">Bekyk die spyskaart</a> </div> </div> <div class=\"ds-food-media\"> <img src=\"./images/kos.webp\" alt=\"Geroosterde braaibroodjies met tamatie en ’n bakkie slaai.\" width=\"623\" height=\"623\"> </div> </article>",
+      "css": ".ds-service-row { display: grid; grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr); grid-template-areas: \"copy art\"; align-items: center; gap: clamp(1.6rem, 6vw, 5.25rem); color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-service-copy { grid-area: copy; }\n.ds-service-copy h2 { font-size: clamp(2.05rem, 4.25vw, 3.6rem); margin: 0; font-family: var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); font-weight: 800; line-height: 1.04; letter-spacing: -.022em; }\n.ds-service-copy p { max-width: 42ch; margin-top: .85rem; color: var(--muted, #594154); font-size: clamp(1.1rem, 1.55vw, 1.24rem); margin-bottom: 0; }\n.ds-service-food { --service-ground: var(--peach, #ffead8); }\n.ds-service-art { position: relative; grid-area: art; aspect-ratio: 1.64; overflow: hidden; border-radius: var(--corner, 1rem); background: var(--service-ground); }\n.ds-service-art img { position: absolute; inset: 11% 12%; width: 76%; height: 78%; object-fit: contain; display: block; }\n.ds-service-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.3rem; margin-top: .9rem; }\n@media (max-width: 760px) { .ds-service-row { grid-template-columns: minmax(0, 1fr); grid-template-areas: \"art\" \"copy\"; gap: 1.1rem; } .ds-service-art { aspect-ratio: 1.75; } }\n.ds-text-link { display: inline-flex; align-items: center; gap: .4rem; width: fit-content; min-height: 44px; color: var(--berry, #932147); font: 750 1rem/1.27 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }\n.ds-text-link:hover { text-decoration-thickness: 2px; }\n.ds-text-link:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-text-link .ds-icon { transition: transform .2s var(--ease, cubic-bezier(.2, .75, .2, 1)); }\n.ds-text-link:hover .ds-icon { transform: translate(2px, -2px); }\n@media (prefers-reduced-motion: reduce) { .ds-text-link .ds-icon { transition: none; } .ds-text-link:hover .ds-icon { transform: none; } }"
+    },
+    {
+      "name": "Alternating everyday service rows",
+      "kind": "card",
+      "refersTo": "service-art-gifts",
+      "description": "Three full-width services with alternating illustrations and dedicated enquiry links.",
+      "html": "<div class=\"ds-everyday-services\"> <article class=\"ds-service-row ds-service-gift\" id=\"geskenke\" aria-labelledby=\"geskenke-title\"> <div class=\"ds-service-copy\"> <h2 id=\"geskenke-title\">Geskenke soek</h2> <p>Vir ’n verjaarsdag, huweliksherdenking of troue. Sê vir my vir wie dit is en wat jy wil spandeer, dan help ek jou iets gepas kry.</p> <a class=\"ds-text-link\" href=\"#kontak\"> Vra oor ’n geskenk <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19 19 5M7 5h12v12\"/></svg> </a> </div> <div class=\"ds-service-art\"><img src=\"./images/illustrasie-geskenk.webp\" alt=\"\" width=\"381\" height=\"480\"></div> </article> <article class=\"ds-service-row ds-service-iron\" id=\"strykwerk\" aria-labelledby=\"strykwerk-title\"> <div class=\"ds-service-copy\"> <h2 id=\"strykwerk-title\">Stryk- en herstelwerk</h2> <p>Ek help met die week se strykgoed en klein klereherstelwerk, soos ’n los soom of ’n knoop wat af is. Laat weet watter klere aandag nodig het en teen wanneer.</p> <a class=\"ds-text-link\" href=\"#kontak\"> Vra oor stryk- of herstelwerk <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19 19 5M7 5h12v12\"/></svg> </a> </div> <div class=\"ds-service-art\"><img src=\"./images/illustrasie-strykwerk.webp\" alt=\"\" width=\"399\" height=\"480\"></div> </article> <article class=\"ds-service-row ds-service-ride\" id=\"vervoer\" aria-labelledby=\"vervoer-title\"> <div class=\"ds-service-copy\"> <h2 id=\"vervoer-title\">Vervoer vir ouer mense</h2> <p>Ek laai jou ma of pa tuis op vir ’n doktersafspraak of inkopies. Ek wag terwyl hulle besig is en neem hulle weer huis toe.</p> <a class=\"ds-text-link\" href=\"#kontak\"> Vra oor ’n rit <svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19 19 5M7 5h12v12\"/></svg> </a> </div> <div class=\"ds-service-art\"><img src=\"./images/illustrasie-vervoer.webp\" alt=\"\" width=\"432\" height=\"480\"></div> </article> </div>",
+      "css": ".ds-everyday-services { display: grid; gap: clamp(2.5rem, 6vw, 5.5rem); margin-top: clamp(2.5rem, 6vw, 5.5rem); color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-service-row { display: grid; grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr); grid-template-areas: \"copy art\"; align-items: center; gap: clamp(1.6rem, 6vw, 5.25rem); }\n.ds-everyday-services > .ds-service-row:nth-child(odd) { grid-template-areas: \"art copy\"; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); }\n.ds-service-copy { grid-area: copy; }\n.ds-service-copy h2 { font-size: clamp(2.05rem, 4.25vw, 3.6rem); margin: 0; font-family: var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); font-weight: 800; line-height: 1.04; letter-spacing: -.022em; }\n.ds-service-copy p { max-width: 42ch; margin-top: .85rem; color: var(--muted, #594154); font-size: clamp(1.1rem, 1.55vw, 1.24rem); margin-bottom: 0; }\n.ds-service-copy > .ds-text-link { margin-top: .9rem; }\n.ds-service-gift { --service-ground: var(--pink, #f9dbe5); }\n.ds-service-iron { --service-ground: var(--lilac, #d8c3ee); }\n.ds-service-ride { --service-ground: var(--leaf, #e4ebcf); }\n.ds-service-art { position: relative; grid-area: art; aspect-ratio: 1.64; overflow: hidden; border-radius: var(--corner, 1rem); background: var(--service-ground, var(--pink, #f9dbe5)); }\n.ds-service-art img { position: absolute; inset: 11% 12%; width: 76%; height: 78%; object-fit: contain; display: block; }\n@media (max-width: 760px) { .ds-service-row, .ds-everyday-services > .ds-service-row:nth-child(odd) { grid-template-columns: minmax(0, 1fr); grid-template-areas: \"art\" \"copy\"; gap: 1.1rem; } .ds-service-art { aspect-ratio: 1.75; } }\n@media (prefers-reduced-motion: no-preference) { .ds-service-art img { transition: transform .5s var(--ease, cubic-bezier(.2, .75, .2, 1)); } .ds-service-row:focus-within .ds-service-art img { transform: rotate(-4deg) scale(1.06); } }\n@media (hover: hover) and (prefers-reduced-motion: no-preference) { .ds-service-row:hover .ds-service-art img { transform: rotate(-4deg) scale(1.06); } }\n.ds-text-link { display: inline-flex; align-items: center; gap: .4rem; width: fit-content; min-height: 44px; color: var(--berry, #932147); font: 750 1rem/1.27 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }\n.ds-text-link:hover { text-decoration-thickness: 2px; }\n.ds-text-link:focus-visible { outline: 3px solid var(--berry, #932147); outline-offset: 5px; }\n.ds-icon { inline-size: 1.2em; block-size: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-text-link .ds-icon { transition: transform .2s var(--ease, cubic-bezier(.2, .75, .2, 1)); }\n.ds-text-link:hover .ds-icon { transform: translate(2px, -2px); }\n@media (prefers-reduced-motion: reduce) { .ds-text-link .ds-icon { transition: none; } .ds-text-link:hover .ds-icon { transform: none; } }"
+    },
+    {
+      "name": "Booking step",
+      "kind": "custom",
+      "refersTo": "booking-step",
+      "description": "A honey step number and an explanatory row on Plum Ink.",
+      "html": "<div class=\"ds-booking\"><ol class=\"ds-booking-steps\" role=\"list\"><li><span class=\"ds-step-number\" aria-hidden=\"true\">3</span><div><h3>Ek bevestig tyd en koste</h3><p>Ek laat jou weet of ek beskikbaar is en wat dit sal kos.</p></div></li></ol></div>",
+      "css": ".ds-booking { padding: 1.25rem; background: var(--ink, #391a3d); color: var(--white, #fffdf8); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-booking-steps { margin: 0; padding: 0; list-style: none; }\n.ds-booking-steps li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: .95rem; padding: 1.15rem 0; border-block: 1px solid #815e80; }\n.ds-step-number { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border-radius: 50%; background: var(--honey, #ffd27f); color: var(--ink, #391a3d); font: 800 1.15rem/1 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); }\n.ds-booking h3 { margin: 0; font: 800 clamp(1.32rem, 2vw, 1.8rem)/1.04 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); letter-spacing: -.022em; }\n.ds-booking p { margin: .35rem 0 0; color: var(--pink, #f9dbe5); font-size: 1.075rem; }"
+    },
+    {
+      "name": "First-person story",
+      "kind": "custom",
+      "refersTo": "story-panel",
+      "description": "A Rose Pink panel with a display heading and personal introduction.",
+      "html": "<div class=\"ds-story-panel\"> <h2>Ek hou daarvan<br> om te help.</h2> <div class=\"ds-story-copy\"> <p>Ek geniet dit om mense vir ’n lekker kuier bymekaar te bring, ’n geskenk te kry wat iemand laat glimlag of ’n ou gunstelinghemp weer reg te maak.</p> <p>Ek het met Ek Like begin omdat ek graag mense help. Soms is dit iets lekkers vir die tafel. Soms is dit net ’n rit wat iemand se dag makliker maak.</p> </div> </div>",
+      "css": ".ds-story-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: clamp(1.1rem, 5vw, 4.9rem); padding: clamp(1.6rem, 5vw, 4rem); border-radius: var(--panel-corner, 1.75rem); background: var(--pink, #f9dbe5); color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-story-panel h2 { font-size: clamp(2.3rem, 4.6vw, 4.1rem); margin: 0; font-family: var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); font-weight: 800; line-height: 1.04; letter-spacing: -.022em; }\n.ds-story-copy { max-width: 62ch; color: var(--muted, #594154); font-size: clamp(1.1rem, 1.6vw, 1.23rem); }\n.ds-story-copy p { margin: 0; }\n.ds-story-copy p + p { margin-top: .7rem; }\n@media (max-width: 760px) { .ds-story-panel { grid-template-columns: minmax(0, 1fr); } .ds-story-panel h2 br { display: none; } }"
+    },
+    {
+      "name": "Sample menu sheet",
+      "kind": "custom",
+      "refersTo": "menu-sheet",
+      "description": "A Warm White menu with category links, circular food images and ruled dish descriptions.",
+      "html": "<div class=\"ds-menu-sheet\"> <section class=\"ds-menu-intro\" aria-labelledby=\"spyskaart-titel\"> <h1 id=\"spyskaart-titel\">Spyskaart</h1> <p>Voorbeeldgeregte vir jou volgende braai, partytjie of Kersete. Ek bevestig beskikbaarheid en pryse wanneer ons gesels.</p> <nav class=\"ds-menu-jumps\" aria-label=\"Spyskaartafdelings\"> <a href=\"#slaaie\">Slaaie</a> <a href=\"#braaibroodjies\">Braaibroodjies</a> <a href=\"#soetgoed\">Soetgoed</a> </nav> </section> <div class=\"ds-menu-categories\"> <section class=\"ds-menu-category\" id=\"slaaie\" aria-labelledby=\"slaaie-titel\"> <div class=\"ds-menu-category-heading\"> <img class=\"ds-menu-dish-photo\" src=\"./images/menu-slaai.webp\" alt=\"Aartappelslaai met vars kruie in ’n keramiekbak.\" width=\"480\" height=\"480\"> <h2 id=\"slaaie-titel\">Slaaie</h2> </div> <ul role=\"list\"> <li> <strong>Aartappelslaai</strong> <p>Romerig, met vars kruie.</p> </li> <li> <strong>Griekse slaai</strong> <p>Komkommer, tamatie, olywe en feta.</p> </li> <li> <strong>Drieboontjieslaai</strong> <p>Drie soorte bone in ’n soetsuur slaaisous.</p> </li> </ul> </section> <section class=\"ds-menu-category\" id=\"braaibroodjies\" aria-labelledby=\"braaibroodjies-titel\"> <div class=\"ds-menu-category-heading\"> <img class=\"ds-menu-dish-photo\" src=\"./images/menu-braaibrood.webp\" alt=\"Geroosterde braaibroodjies met tamatie, kaas en uie.\" width=\"480\" height=\"480\"> <h2 id=\"braaibroodjies-titel\">Braai&shy;broodjies</h2> </div> <ul role=\"list\"> <li> <strong>Tamatie, kaas en uie</strong> <p>Die klassieke braaibroodjie, goudbruin gebraai.</p> </li> <li> <strong>Cheddarkaas en blatjang</strong> <p>Skerp kaas met ’n lagie soet blatjang.</p> </li> <li> <strong>Sampioene en mozzarella</strong> <p>Geroosterde sampioene met gesmelte mozzarella.</p> </li> </ul> </section> <section class=\"ds-menu-category\" id=\"soetgoed\" aria-labelledby=\"soetgoed-titel\"> <div class=\"ds-menu-category-heading\"> <img class=\"ds-menu-dish-photo\" src=\"./images/menu-melktert.webp\" alt=\"’n Sny melktert met kaneel bo-oor.\" width=\"480\" height=\"480\"> <h2 id=\"soetgoed-titel\">Soetgoed</h2> </div> <ul role=\"list\"> <li> <strong>Melktert</strong> <p>’n Romerige melkvulsel met kaneel bo-oor.</p> </li> <li> <strong>Sjokoladebruintjies</strong> <p>Ryk sjokolade met ’n sagte middel.</p> </li> <li> <strong>Mini-koeksisters</strong> <p>Klein, bros vlegsels in stroop.</p> </li> </ul> </section> </div> </div>",
+      "css": ".ds-menu-sheet { box-sizing: border-box; color: var(--ink, #391a3d); font: 400 1rem/1.55 var(--body, \"Hanken Grotesk\", system-ui, sans-serif); }\n.ds-menu-intro h1, .ds-menu-category h2 { margin: 0; font-family: var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); font-weight: 800; line-height: 1.04; letter-spacing: -.022em; }\n.ds-menu-category li p { margin-bottom: 0; }\n.ds-menu-dish-photo { display: block; }\n.ds-menu-sheet {\n  padding: clamp(1.35rem, 4.3vw, 3.65rem);\n  border: 1px solid var(--line, #e7ced5);\n  border-radius: var(--corner, 1rem);\n  background: var(--white, #fffdf8);\n}\n\n.ds-menu-intro { text-align: center; }\n.ds-menu-intro h1 { font-size: clamp(3rem, 6.1vw, 5.5rem); }\n\n.ds-menu-intro p {\n  max-width: 48ch;\n  margin: .9rem auto 0;\n  color: var(--muted, #594154);\n  font-size: clamp(1rem, 1.5vw, 1.18rem);\n}\n\n.ds-menu-jumps {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 0 clamp(.6rem, 2.5vw, 1.75rem);\n  width: min(100%, 25rem);\n  margin: 1.65rem auto 0;\n  border-block: 1px solid var(--line, #e7ced5);\n}\n\n.ds-menu-jumps a {\n  display: inline-flex;\n  align-items: center;\n  min-height: 44px;\n  color: var(--berry, #932147);\n  font-weight: 750;\n  text-decoration: none;\n}\n\n.ds-menu-jumps a:hover { text-decoration: underline; }\n\n.ds-menu-categories {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  margin-top: clamp(2.15rem, 4.5vw, 3.6rem);\n}\n\n.ds-menu-category {\n  min-width: 0;\n  padding-inline: clamp(.85rem, 2.4vw, 2rem);\n}\n\n.ds-menu-category + .ds-menu-category { border-inline-start: 1px solid var(--line, #e7ced5); }\n\n.ds-menu-category-heading {\n  display: grid;\n  justify-items: center;\n  gap: 1.1rem;\n  text-align: center;\n}\n\n.ds-menu-category h2 { font-size: clamp(1.65rem, 2.7vw, 2.45rem); }\n\n.ds-menu-dish-photo {\n  width: clamp(8.5rem, 14.5vw, 12.25rem);\n  height: auto;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  object-fit: cover;\n}\n\n.ds-menu-category ul {\n  padding: 0;\n  margin: 1.15rem 0 0;\n  list-style: none;\n}\n\n.ds-menu-category li {\n  padding: .85rem 0;\n  border-top: 1px solid var(--line, #e7ced5);\n}\n\n.ds-menu-category li:last-child { padding-bottom: 0; }\n.ds-menu-category strong { font-size: 1.08rem; font-weight: 750; }\n.ds-menu-category li p { margin-top: .2rem; color: var(--muted, #594154); line-height: 1.45; }\n\n@media (max-width: 900px) {\n  .ds-menu-categories { grid-template-columns: minmax(0, 1fr); gap: 2rem; }\n  .ds-menu-category { padding-inline: 0; }\n\n  .ds-menu-category + .ds-menu-category {\n    padding-top: 2rem;\n    border-inline-start: 0;\n    border-top: 1px solid var(--line, #e7ced5);\n  }\n\n  .ds-menu-category-heading {\n    display: flex;\n    align-items: center;\n    gap: clamp(.7rem, 3.5vw, 1.4rem);\n    text-align: left;\n  }\n\n  .ds-menu-category h2 { font-size: clamp(1.5rem, 5.6vw, 2.35rem); }\n  .ds-menu-dish-photo { width: clamp(4.4rem, 22vw, 8.5rem); }\n  .ds-menu-jumps a { font-size: .94rem; }\n}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Stoep stories",
+    "overview": "Ek Like feels like being welcomed to a Pretoria stoep. Generous headlines and screen-print-style illustration pair with practical, first-person Afrikaans. The smiling heart and hand-drawn marks give the brand a familiar face.\n\n“Meer tyd vir jou mense.” introduces help with errands and gatherings. Four service shortcuts, a first-person introduction and calmly spaced booking instructions make asking for help feel straightforward. A food illustration connects the catering row to the sample menu.",
+    "keyCharacteristics": [
+      "Plum ink and raspberry actions on blush paper.",
+      "Bold, close-set display type with easy-reading body text.",
+      "Rounded service illustration grounds and hand-drawn accents."
+    ],
+    "rules": [],
+    "dos": [
+      "Do give the illustration, headline and first action enough space to read together.",
+      "Do keep all four services directly accessible from the shortcut strip.",
+      "Do dedicate saturated action color to meaningful links, controls and their focus states.",
+      "Do keep service-specific enquiry links and visible steps for confirming availability and cost."
+    ],
+    "donts": [
+      "Don't add raised shadows to service cards or content panels.",
+      "Don't extend continuous drift beyond the five hero motifs."
+    ]
+  }
+}

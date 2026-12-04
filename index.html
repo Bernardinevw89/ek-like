@@ -3,103 +3,197 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFF8EE">
-  <meta name="description" content="Ek Like help in Pretoria met kos vir jou kuier, geskenke, strykwerk, klein klereherstelwerk en vervoer vir ouer mense.">
+  <meta name="theme-color" content="#fff4f8">
+  <meta name="description" content="Ek Like help in Pretoria met kuierreëlings en kos, geskenke, stryk- en klereherstelwerk, en ritte vir ouer mense.">
   <title>Ek Like | ’n Helpende hand in Pretoria</title>
   <link rel="icon" href="./ek-like-logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="preload" href="./fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
+  <script src="./navigation.js" defer></script>
 </head>
 <body id="bo">
   <a class="skip" href="#inhoud">Spring na inhoud</a>
-  <header class="header shell">
-    <a class="brand" href="#bo"><img src="./ek-like-logo.svg" alt="" width="40" height="40">Ek Like<span>.</span></a>
-    <nav aria-label="Hoofnavigasie">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1.1-4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8c.3-.3.8-.2 1 .2l.7 1.4c.2.4 0 .7-.3 1l-.5.4a6 6 0 0 0 3.2 2.5l.5-.7c.2-.3.6-.3.9-.2l1.5.8c.4.2.4.6.3 1-.3.8-1 1.1-1.8 1.1-2.7-.2-6.2-3.1-6.2-5.9 0-.7.2-1.2.7-1.6Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  </svg>
+
+  <header class="site-header shell">
+    <a class="brand" href="#bo" aria-label="Ek Like, tuis">
+      <img src="./ek-like-logo.svg" alt="" width="41" height="41">
+      <span>Ek Like<span class="brand-period">.</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Hoofnavigasie">
       <a href="#dienste">Dienste</a>
-      <a href="#vervoer">Vervoer</a>
-      <a class="pill pill-small" href="#kontak">Kontak</a>
+      <a href="./spyskaart.html">Spyskaart</a>
+      <a href="#oor-ek-like">Oor my</a>
+      <a href="#hoe-dit-werk">Hoe dit werk</a>
+      <a href="#kontak">Kontak</a>
     </nav>
+    <a class="button button-outline header-chat" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20jou%20dienste.">
+      <svg class="icon" aria-hidden="true"><use href="#chat"/></svg> WhatsApp
+    </a>
+    <button class="menu-trigger button button-outline" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false">
+      Kieslys <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
   </header>
 
-  <main id="inhoud">
+  <dialog id="mobile-menu" aria-labelledby="menu-title">
+    <div class="drawer-head">
+      <strong id="menu-title">Kieslys</strong>
+      <button type="button" class="menu-close" aria-label="Maak kieslys toe" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav aria-label="Mobiele navigasie">
+      <a href="#bo">Tuis</a>
+      <a href="#dienste">Alle dienste</a>
+      <a href="./spyskaart.html">Spyskaart</a>
+      <div class="drawer-services">
+        <a href="#kos">Kuierreëlings en kos</a>
+        <a href="#geskenke">Geskenke soek</a>
+        <a href="#strykwerk">Stryk- en herstelwerk</a>
+        <a href="#vervoer">Vervoer vir ouer mense</a>
+      </div>
+      <a href="#oor-ek-like">Oor my</a>
+      <a href="#hoe-dit-werk">Hoe dit werk</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </dialog>
+
+  <main id="inhoud" tabindex="-1">
     <section class="hero shell" aria-labelledby="hooftitel">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="pin" aria-hidden="true"></span>Pretoria, Gauteng</p>
-        <h1 id="hooftitel">’n Helpende hand vir jou <em>besige dae.</em></h1>
-        <p class="intro">Van slaaie vir Saterdag se braai tot ’n rit dokter toe vir jou ma of pa. Ek help met die dinge wat jou dag vol maak, sodat jy meer tyd vir jou mense het.</p>
-        <div class="actions">
-          <a class="pill" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20jou%20dienste.">Stuur ’n WhatsApp</a>
-          <a class="text-link" href="#dienste">Kyk na my dienste</a>
+        <h1 id="hooftitel">Meer tyd vir<br><span>jou mense.</span></h1>
+        <p>Ek help in Pretoria met kos en reëlings vir jou kuier, geskenke, stryk- en herstelwerk, en ritte vir ouer mense.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20soek%20graag%20hulp%20met%20%E2%80%A6%20Ek%20het%20dit%20nodig%20teen%20%E2%80%A6">
+            <svg class="icon" aria-hidden="true"><use href="#chat"/></svg> Stuur ’n WhatsApp
+          </a>
+          <a class="text-link" href="#dienste">Bekyk dienste <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
         </div>
       </div>
       <div class="hero-media">
-        <img src="./kuier.jpg" alt="Hande sit ’n bak slaai op ’n kuierstoep se gedekte tafel neer" width="1250" height="937" fetchpriority="high">
-      </div>
-    </section>
-
-    <section class="services shell" id="dienste" aria-labelledby="dienste-titel">
-      <div class="section-heading">
-        <h2 id="dienste-titel">Waarmee kan ek help?</h2>
-        <p>Vir die kuier wat voorlê en die goed wat wag.</p>
-      </div>
-      <div class="service-grid">
-        <article class="card card-food">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24c0 7-5.5 12-12 12S4 22 4 15Zm7 12v2h10v-2M8 15a4 4 0 0 1 5-5 4 4 0 0 1 7-1 4 4 0 0 1 5 6m-9-8 2-4"/></svg>
-          <h3>Kos vir jou kuier</h3>
-          <p>Bestel slaaie, braaibroodjies en snoeperye vir jou braai, ete of klein funksie. Ek kan ook met die reëlings help.</p>
-          <a class="text-link" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Kan%20jy%20asseblief%20vir%20my%20die%20spyskaart%20stuur%3F">Vra vir die spyskaart</a>
-        </article>
-        <article class="card card-gift">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 15v13h20V15M4 10h24v5H4zm12 0v18m0-18h-5a3 3 0 1 1 3-3c1 1 2 3 2 3Zm0 0h5a3 3 0 1 0-3-3c-1 1-2 3-2 3Z"/></svg>
-          <h3>Geskenke soek</h3>
-          <p>Van verjaarsdae tot troues en huweliksherdenkings. Vertel my vir wie dit is en wat jy wil spandeer. Ek help jou om iets gepas te kry.</p>
-        </article>
-        <article class="card card-home">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m8 8 5-3h6l5 3 5 4-4 6-3-2v12H10V16l-3 2-4-6 5-4Zm5-3c0 3 1 4 3 4s3-1 3-4"/></svg>
-          <h3>Strykwerk en herstelwerk</h3>
-          <p>Begin jou strykmandjie soos Kilimanjaro lyk? Ek help met strykgoed, hemde wat knope kort en broeke met los some.</p>
-        </article>
-        <article class="card card-ride">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m6 14 3-7h14l3 7M4 23v4h4v-4m16 0v4h4v-4M4 14h24v9H4zm5 4h2m10 0h2"/></svg>
-          <h3>Vervoer vir ouer mense</h3>
-          <p>Ek laai jou ma of pa by die huis op, neem hulle na ’n afspraak of die winkels, wag en neem hulle weer huis toe.</p>
-          <a class="text-link" href="#vervoer">Hoe ’n rit werk</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="ride-section" id="vervoer" aria-labelledby="vervoer-titel">
-      <div class="shell ride-layout">
-        <div>
-          <p class="eyebrow">Vervoer vir ouer mense</p>
-          <h2 id="vervoer-titel">Van die huis af<br> en weer <em>huis toe.</em></h2>
-          <p>As jy nie self jou ma of pa dokter toe of winkels toe kan neem nie, help ek met die hele rit.</p>
-          <a class="pill pill-light" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20vervoer.%20Die%20datum%20en%20tyd%20is%20">Vra oor ’n rit</a>
+        <div class="hero-scene" role="img" aria-label="Illustrasie van Ek Like se gasvrou, omring deur braaibroodjies en slaai, ’n kuierlys, ’n geskenk, strykgoed en ’n motor.">
+          <img class="hero-portrait" src="./images/illustrasie-gasvrou.webp" srcset="./images/illustrasie-gasvrou-small.webp 416w, ./images/illustrasie-gasvrou.webp 768w" sizes="(max-width: 760px) 55vw, (max-width: 1400px) 28vw, 380px" alt="" width="768" height="960" fetchpriority="high">
+          <img class="hero-motif hero-gift" src="./images/illustrasie-geskenk.webp" alt="" width="381" height="480">
+          <img class="hero-motif hero-food" src="./images/illustrasie-kuier.webp" alt="" width="480" height="480">
+          <img class="hero-motif hero-plan" src="./images/illustrasie-kuierlys.webp" alt="" width="420" height="420">
+          <img class="hero-motif hero-clothing" src="./images/illustrasie-strykwerk.webp" alt="" width="399" height="480">
+          <img class="hero-motif hero-ride" src="./images/illustrasie-vervoer.webp" alt="" width="432" height="480">
         </div>
-        <ol class="ride-steps">
-          <li><h3>Ek laai hulle tuis op</h3><p>Ons reël vooraf die datum, tyd, oplaaiadres en bestemming.</p></li>
-          <li><h3>Ek wag terwyl hulle besig is</h3><p>Ek neem hulle na die afspraak of winkels en wag tot hulle klaar is.</p></li>
-          <li><h3>Ek neem hulle weer huis toe</h3><p>Die terugrit is deel van die reëling.</p></li>
+        <svg class="hero-rays" aria-hidden="true" viewBox="0 0 114 100"><path pathLength="1" d="M18 70 6 40M41 58l8-47M64 66l31-28M74 85l30-6"/></svg>
+        <div class="hero-location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Pretoria, Gauteng</div>
+      </div>
+    </section>
+
+    <nav class="quick-services shell" aria-label="Spring na ’n diens">
+      <a href="#kos">Kuierreëlings en kos <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      <a href="#geskenke">Geskenke soek <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      <a href="#strykwerk">Stryk- en herstelwerk <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      <a href="#vervoer">Vervoer vir ouer mense <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+    </nav>
+
+    <section class="services shell" id="dienste" aria-label="Ek Like se dienste">
+      <article class="service-row service-food" id="kos" aria-labelledby="kos-title">
+        <div class="service-copy">
+          <h2 id="kos-title">Kuierreëlings en kos</h2>
+          <p>Van ’n verjaarsdag of Kersete tot Saterdag se braai. Ek help met die reëlings en maak slaaie, braaibroodjies en iets soets vir die tafel.</p>
+          <p>Sê vir my wanneer julle kuier en hoeveel mense saam eet.</p>
+          <div class="service-actions">
+            <a class="text-link" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20soek%20hulp%20met%20%E2%80%99n%20kuier%20op%20%E2%80%A6%20Ons%20is%20%E2%80%A6%20mense%20en%20ek%20wil%20graag%20hulp%20h%C3%AA%20met%20%E2%80%A6">Vra oor jou kuier <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+            <a class="text-link" href="./spyskaart.html">Bekyk die spyskaart</a>
+          </div>
+        </div>
+        <div class="service-art"><img src="./images/illustrasie-kuier.webp" alt="" width="480" height="480" loading="lazy"></div>
+      </article>
+
+      <div class="everyday-services" id="ander-dienste">
+        <article class="service-row service-gift" id="geskenke" aria-labelledby="geskenke-title">
+          <div class="service-copy">
+            <h2 id="geskenke-title">Geskenke soek</h2>
+            <p>Vir ’n verjaarsdag, huweliksherdenking of troue. Sê vir my vir wie dit is en wat jy wil spandeer, dan help ek jou iets gepas kry.</p>
+            <a class="text-link" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20soek%20%E2%80%99n%20geskenk%20vir%20%E2%80%A6%20Die%20geleentheid%20is%20%E2%80%A6%20en%20my%20begroting%20is%20%E2%80%A6">
+              Vra oor ’n geskenk <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg>
+            </a>
+          </div>
+          <div class="service-art"><img src="./images/illustrasie-geskenk.webp" alt="" width="381" height="480" loading="lazy"></div>
+        </article>
+        <article class="service-row service-iron" id="strykwerk" aria-labelledby="strykwerk-title">
+          <div class="service-copy">
+            <h2 id="strykwerk-title">Stryk- en herstelwerk</h2>
+            <p>Ek help met die week se strykgoed en klein klereherstelwerk, soos ’n los soom of ’n knoop wat af is. Laat weet watter klere aandag nodig het en teen wanneer.</p>
+            <a class="text-link" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20soek%20hulp%20met%20strykwerk%20of%20klein%20herstelwerk.%20Ek%20het%20%E2%80%A6%20en%20het%20dit%20nodig%20teen%20%E2%80%A6">
+              Vra oor stryk- of herstelwerk <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg>
+            </a>
+          </div>
+          <div class="service-art"><img src="./images/illustrasie-strykwerk.webp" alt="" width="399" height="480" loading="lazy"></div>
+        </article>
+        <article class="service-row service-ride" id="vervoer" aria-labelledby="vervoer-title">
+          <div class="service-copy">
+            <h2 id="vervoer-title">Vervoer vir ouer mense</h2>
+            <p>Ek laai jou ma of pa tuis op vir ’n doktersafspraak of inkopies. Ek wag terwyl hulle besig is en neem hulle weer huis toe.</p>
+            <a class="text-link" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20%E2%80%99n%20rit%20re%C3%ABl.%20Die%20datum%20en%20tyd%20is%20%E2%80%A6%20Die%20roete%20is%20van%20%E2%80%A6%20na%20%E2%80%A6">
+              Vra oor ’n rit <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg>
+            </a>
+          </div>
+          <div class="service-art"><img src="./images/illustrasie-vervoer.webp" alt="" width="432" height="480" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story shell" id="oor-ek-like" aria-labelledby="storie-titel">
+      <div class="story-panel">
+        <h2 id="storie-titel">Ek hou daarvan<br> om te help.</h2>
+        <div class="story-copy">
+          <p>Ek geniet dit om mense vir ’n lekker kuier bymekaar te bring, ’n geskenk te kry wat iemand laat glimlag of ’n ou gunstelinghemp weer reg te maak.</p>
+          <p>Ek het met Ek Like begin omdat ek graag mense help. Soms is dit iets lekkers vir die tafel. Soms is dit net ’n rit wat iemand se dag makliker maak.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="hoe-dit-werk" aria-labelledby="booking-title">
+      <div class="booking-inner shell">
+        <div class="booking-intro">
+          <h2 id="booking-title">Hoe dit werk</h2>
+          <p>Jy gesels direk met my oor wat jy nodig het.</p>
+          <svg class="booking-stroke" viewBox="0 0 331 109" aria-hidden="true"><path pathLength="1" d="M6 27c53 46 181 58 228 19 42-35-34-62-44-10-8 43 61 65 132 42m-36-17 37 17-26 24"/></svg>
+        </div>
+        <ol class="booking-steps" role="list">
+          <li><span class="step-number" aria-hidden="true">1</span><div><h3>Stuur ’n boodskap of bel</h3><p>Vertel my waarmee jy hulp nodig het en teen wanneer.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">2</span><div><h3>Ons gesels oor die besonderhede</h3><p>Ons maak seker ek weet wat jy nodig het. Vir ’n rit reël ons vooraf die datum, tyd, oplaaiadres en bestemming.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">3</span><div><h3>Ek bevestig tyd en koste</h3><p>Ek laat jou weet of ek beskikbaar is en wat dit sal kos. Dan reël ons dit saam.</p></div></li>
         </ol>
       </div>
     </section>
 
-    <section class="contact shell" id="kontak" aria-labelledby="kontak-titel">
+    <section class="contact shell" id="kontak" aria-labelledby="kontaktitel">
       <div class="contact-panel">
-        <img src="./ek-like-logo.svg" alt="" width="60" height="60" loading="lazy">
-        <h2 id="kontak-titel">Kom ons <em>gesels.</em></h2>
-        <p>Vertel my waarmee jy hulp nodig het en teen wanneer. Ek laat jou weet of ek beskikbaar is en wat dit sal kos.</p>
-        <a class="pill" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20jou%20dienste.">Stuur ’n WhatsApp</a>
-        <a class="phone" href="tel:+27824442834">082 444 2834</a>
+        <div>
+          <h2 id="kontaktitel">Kom ons gesels.</h2>
+          <p>Vertel my waarmee ek jou kan help.</p>
+          <div class="contact-actions">
+            <a class="button" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20jou%20dienste.">
+              <svg class="icon" aria-hidden="true"><use href="#chat"/></svg> Stuur ’n WhatsApp
+            </a>
+            <a class="text-link" href="tel:+27824442834">Bel 082 444 2834</a>
+          </div>
+        </div>
+        <div class="contact-mark" aria-hidden="true">
+          <img src="./ek-like-logo.svg" alt="" width="136" height="136" loading="lazy">
+          <svg viewBox="0 0 224 164"><path d="m34 30-13-17m5 38L5 44m184 84 20 5m-26 12 12 14M172 24l4-18m12 24 18-11"/></svg>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer shell">
-    <a class="brand" href="#bo"><img src="./ek-like-logo.svg" alt="" width="34" height="34">Ek Like<span>.</span></a>
+  <footer class="site-footer shell">
+    <a class="brand" href="#bo" aria-label="Ek Like, boontoe">
+      <img src="./ek-like-logo.svg" alt="" width="32" height="32">
+      <span>Ek Like<span class="brand-period">.</span></span>
+    </a>
     <p>Pretoria, Gauteng</p>
+    <a class="back-to-top" href="#bo">Boontoe <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
   </footer>
 </body>
 </html>
