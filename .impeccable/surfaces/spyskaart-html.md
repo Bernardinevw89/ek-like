@@ -13,6 +13,6 @@ Visitors planning a gathering want to see examples of the salads, braaibroodjies
 
 ## Composition
 
-An ivory menu sheet holds a centered introduction and three direct category links. Each category opens with a circular food image, followed by concise descriptions beside the nine example dish names. The columns stack at narrow widths. The enquiry sits below the menu.
+An ivory menu sheet holds a centered introduction and links to three vertically stacked categories. Each example dish has its own circular food image, name and concise description. Dishes appear in three columns on wide screens and as photo-and-text rows on narrow screens. The enquiry sits below the menu.
 
 References used for visual hierarchy and browsing are [Babel’s dinner menu](https://babylonstoren.com/assets/babel-menu---dinner.pdf) and [Oh Mai’s catering menu](https://omai.co.za/catering-menu/).
