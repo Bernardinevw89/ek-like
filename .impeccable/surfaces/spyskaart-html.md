@@ -2,17 +2,35 @@
 version: 1
 slug: "spyskaart-html"
 primary_target: "spyskaart.html"
-related_targets: ["style.css"]
+related_targets: ["style.css", "navigation.js"]
 ---
 
 # Sample menu
 
 Mode: read
 
-Visitors planning a gathering want to see examples of the salads, braaibroodjies and sweet treats Ek Like could make. The page labels the dishes as examples, includes an enquiry link and explains that availability and prices are confirmed in a conversation. Navigation connects back to all four homepage services.
+## Direction contract
 
-## Composition
+**Thesis**
 
-An ivory menu sheet holds a centered introduction and links to three vertically stacked categories. Each example dish has its own circular food image, name and concise description. Dishes appear in three columns on wide screens and as photo-and-text rows on narrow screens. The enquiry sits below the menu.
+Help Pretoria visitors choose example dishes for a gathering before contacting Ek Like.
 
-References used for visual hierarchy and browsing are [Babel’s dinner menu](https://babylonstoren.com/assets/babel-menu---dinner.pdf) and [Oh Mai’s catering menu](https://omai.co.za/catering-menu/).
+**Visual identity**
+
+Use the homepage header, wordmark, type, palette, looping line and painted catering illustration. Use warm, lightly tinted bands to distinguish the categories.
+
+**Visitor path**
+
+Jump to a category, compare pictured dishes, then send the date, number of people and dish ideas. The introduction explains that availability and prices are confirmed directly.
+
+**First viewport**
+
+Present the title and sample-menu note in a compact shared hero treatment. Place the three category links before the dish lists.
+
+**Form**
+
+Three vertically stacked categories. Each dish pairs its own round photo with its name and description. On mobile, put the photo beside the copy.
+
+**Finish**
+
+Test the nine photos, the category links, the shared navigation and the catering enquiry on the live page.

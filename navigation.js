@@ -1,7 +1,7 @@
 const menu = document.querySelector('#mobile-menu');
 const trigger = document.querySelector('.menu-trigger');
 
-if (typeof menu.showModal === 'function') {
+if (menu && trigger && typeof menu.showModal === 'function') {
   const mobile = window.matchMedia('(max-width: 880px)');
   document.documentElement.classList.add('drawer-ready');
 
@@ -54,7 +54,7 @@ if (hero && 'IntersectionObserver' in window) {
 }
 
 const booking = document.querySelector('.booking');
-if ('IntersectionObserver' in window) {
+if (booking && 'IntersectionObserver' in window) {
   const bookingObserver = new IntersectionObserver(([entry], observer) => {
     if (entry.isIntersecting) {
       booking.classList.add('is-in-view');

@@ -3,38 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff4f8">
+  <meta name="theme-color" content="#fff8eb">
   <meta name="description" content="Kry idees vir jou volgende kuier met Ek Like se voorbeeldspyskaart vir slaaie, braaibroodjies en soetgoed.">
   <title>Spyskaart | Ek Like</title>
   <link rel="icon" href="./ek-like-logo.svg" type="image/svg+xml">
-  <link rel="preload" href="./fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
+  <script src="./navigation.js" defer></script>
 </head>
 <body id="bo">
   <a class="skip" href="#inhoud">Spring na inhoud</a>
-  <header class="site-header menu-header shell">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1.1-4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 8c.3-.3.8-.2 1 .2l.7 1.4c.2.4 0 .7-.3 1l-.5.4a6 6 0 0 0 3.2 2.5l.5-.7c.2-.3.6-.3.9-.2l1.5.8c.4.2.4.6.3 1-.3.8-1 1.1-1.8 1.1-2.7-.2-6.2-3.1-6.2-5.9 0-.7.2-1.2.7-1.6Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  </svg>
+
+  <header class="site-header shell">
     <a class="brand" href="./" aria-label="Ek Like, tuis">
       <img src="./ek-like-logo.svg" alt="" width="41" height="41">
       <span>Ek Like<span class="brand-period">.</span></span>
     </a>
-    <nav aria-label="Hoofnavigasie">
-      <a class="back-to-top" href="./#dienste">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg> Terug na dienste
-      </a>
+    <nav class="site-nav" aria-label="Hoofnavigasie">
+      <a href="./#dienste">Dienste</a>
+      <a href="#inhoud" aria-current="page">Spyskaart</a>
+      <a href="./#oor-ek-like">Oor my</a>
+      <a href="./#hoe-dit-werk">Hoe dit werk</a>
+      <a href="./#kontak">Kontak</a>
     </nav>
+    <a class="button button-outline header-chat" href="https://wa.me/27824442834?text=Hallo%20Ek%20Like%21%20Ek%20wil%20graag%20uitvind%20oor%20jou%20dienste.">
+      <svg class="icon" aria-hidden="true"><use href="#chat"/></svg> WhatsApp
+    </a>
+    <a class="header-page-link" href="./#dienste">Dienste</a>
+    <button class="menu-trigger button button-outline" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false">
+      Kieslys <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
   </header>
+
+  <dialog id="mobile-menu" aria-labelledby="menu-title">
+    <div class="drawer-head">
+      <strong id="menu-title">Kieslys</strong>
+      <button type="button" class="menu-close" aria-label="Maak kieslys toe" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav aria-label="Mobiele navigasie">
+      <a href="./">Tuis</a>
+      <a href="./#dienste">Alle dienste</a>
+      <a href="#inhoud" aria-current="page">Spyskaart</a>
+      <div class="drawer-services">
+        <a href="./#kos">Kuierreëlings en kos</a>
+        <a href="./#geskenke">Geskenke soek</a>
+        <a href="./#strykwerk">Stryk- en herstelwerk</a>
+        <a href="./#vervoer">Vervoer vir ouer mense</a>
+      </div>
+      <a href="./#oor-ek-like">Oor my</a>
+      <a href="./#hoe-dit-werk">Hoe dit werk</a>
+      <a href="./#kontak">Kontak</a>
+    </nav>
+  </dialog>
 
   <main class="shell sample-menu" id="inhoud" tabindex="-1">
     <div class="menu-sheet">
       <section class="menu-intro" aria-labelledby="spyskaart-titel">
-        <h1 id="spyskaart-titel">Spyskaart</h1>
-        <p>Voorbeeldgeregte vir jou volgende braai, partytjie of Kersete. Ek bevestig beskikbaarheid en pryse wanneer ons gesels.</p>
-        <nav class="menu-jumps" aria-label="Spyskaartafdelings">
-          <a href="#slaaie">Slaaie</a>
-          <a href="#braaibroodjies">Braaibroodjies</a>
-          <a href="#soetgoed">Soetgoed</a>
-        </nav>
+        <div class="menu-intro-copy">
+          <h1 id="spyskaart-titel">Spyskaart</h1>
+          <p>Voorbeeldgeregte vir jou volgende braai, partytjie of Kersete. Ek bevestig beskikbaarheid en pryse wanneer ons gesels.</p>
+        </div>
+        <div class="menu-intro-art" aria-hidden="true">
+          <svg viewBox="0 0 420 245"><path d="M30 95c-17-34 29-71 89-67 38 3 54 28 43 50-9 20-31 20-36 3-14-43 140-71 231-5 38 28 50 55 21 73"/></svg>
+          <img src="./images/ek-like-kuier.webp" width="640" height="480" alt="">
+        </div>
       </section>
+
+      <nav class="menu-jumps" aria-label="Spyskaartafdelings">
+        <a href="#slaaie">Slaaie <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+        <a href="#braaibroodjies">Braaibroodjies <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+        <a href="#soetgoed">Soetgoed <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      </nav>
 
       <div class="menu-categories">
         <section class="menu-category" id="slaaie" aria-labelledby="slaaie-titel">
@@ -120,7 +165,7 @@
       </div>
     </div>
 
-    <section class="menu-enquiry" aria-labelledby="menu-navraag">
+    <section class="contact-panel menu-enquiry" aria-labelledby="menu-navraag">
       <div class="menu-enquiry-copy">
         <h2 id="menu-navraag">Wat beplan jy?</h2>
         <p>Stuur die datum, vir hoeveel mense jy kos nodig het en wat jy in gedagte het.</p>

@@ -1,41 +1,57 @@
 ---
 version: alpha
 name: Ek Like
-description: A welcoming visual identity drawn from a Pretoria stoep gathering.
+description: A handmade neighbourhood invitation for practical help in Pretoria.
 colors:
-  primary: "#932147"
-  raspberry-deep: "#751735"
-  stoep-lilac: "#d8c3ee"
-  braai-peach: "#ffead8"
-  rose-pink: "#f9dbe5"
-  soft-leaf: "#e4ebcf"
-  heart-coral: "#ff8e9a"
-  honey: "#ffd27f"
-  plum-ink: "#391a3d"
-  muted-plum: "#594154"
-  blush-paper: "#fff4f8"
-  warm-white: "#fffdf8"
-  pale-rule: "#e7ced5"
-  booking-rule: "#815e80"
+  primary: "#a23b31"
+  tomato-dark: "#79281f"
+  apricot: "#f9dccd"
+  petal: "#f6cac7"
+  butter: "#ffe5a5"
+  leaf: "#dce8c5"
+  mint: "#dfede3"
+  pine: "#2c4438"
+  ribbon: "#cb7162"
+  menu-slaai: "#ebf1db"
+  menu-braai: "#fff0cb"
+  menu-soet: "#fae2d9"
+  paper: "#fff8eb"
+  cream: "#fffdf4"
+  ink: "#38251e"
+  muted: "#62483d"
+  line: "#d9bbab"
+  pine-line: "#72927d"
 typography:
   display:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "5.25rem"
-    fontWeight: 800
-    lineHeight: 0.99
-    letterSpacing: "-0.022em"
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "5.55rem"
+    fontWeight: 750
+    lineHeight: 0.97
+    letterSpacing: "-0.035em"
   headline:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "4.65rem"
-    fontWeight: 800
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "4.8rem"
+    fontWeight: 750
     lineHeight: 1.04
-    letterSpacing: "-0.022em"
+    letterSpacing: "-0.035em"
   title:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "3.6rem"
-    fontWeight: 800
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "3.55rem"
+    fontWeight: 750
     lineHeight: 1.04
-    letterSpacing: "-0.022em"
+    letterSpacing: "-0.035em"
+  dish-name:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "1.6rem"
+    fontWeight: 750
+    lineHeight: 1.13
+    letterSpacing: "-0.035em"
+  wordmark:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "2rem"
+    fontWeight: 850
+    lineHeight: 0.98
+    letterSpacing: "-0.045em"
   body:
     fontFamily: "Hanken Grotesk, system-ui, sans-serif"
     fontSize: "1rem"
@@ -45,151 +61,146 @@ typography:
     fontFamily: "Hanken Grotesk, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 750
-    lineHeight: 1.2
+    lineHeight: 1.15
 rounded:
-  artwork: "1rem"
-  panel: "1.75rem"
+  panel-min: "1.4rem"
+  panel-max: "3rem"
+  shortcut: "1rem"
+  navigation: "2rem"
   pill: "999px"
 spacing:
-  content-max: "79rem"
+  shell-max: "80rem"
+  editorial-max: "70rem"
+  booking-max: "72rem"
   gutter-min: "1rem"
   gutter-max: "3.5rem"
   section-min: "3.75rem"
-  section-max: "7rem"
-  panel-padding-min: "1.55rem"
-  panel-padding-max: "4rem"
+  section-max: "7.75rem"
 components:
   page:
-    backgroundColor: "{colors.blush-paper}"
-    textColor: "{colors.plum-ink}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     typography: "{typography.body}"
   button-primary:
     backgroundColor: "{colors.primary}"
-    textColor: "{colors.warm-white}"
+    textColor: "{colors.cream}"
     typography: "{typography.label}"
     rounded: "{rounded.pill}"
-    padding: "0.75rem 1.2rem"
+    padding: "0.65rem 1.15rem"
   button-primary-hover:
-    backgroundColor: "{colors.raspberry-deep}"
+    backgroundColor: "{colors.tomato-dark}"
+  button-primary-active:
+    backgroundColor: "{colors.ink}"
   button-outline:
-    textColor: "{colors.plum-ink}"
+    textColor: "{colors.tomato-dark}"
     typography: "{typography.label}"
     rounded: "{rounded.pill}"
-    padding: "0.75rem 1.2rem"
+    padding: "0.65rem 1.15rem"
   button-outline-hover:
-    backgroundColor: "{colors.plum-ink}"
-    textColor: "{colors.warm-white}"
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.cream}"
   text-link:
-    textColor: "{colors.primary}"
+    textColor: "{colors.tomato-dark}"
   header-navigation:
-    textColor: "{colors.plum-ink}"
-  service-shortcut:
-    textColor: "{colors.plum-ink}"
-  service-shortcut-hover:
-    backgroundColor: "{colors.rose-pink}"
-  location-pill:
-    backgroundColor: "{colors.warm-white}"
-    textColor: "{colors.plum-ink}"
-    rounded: "{rounded.pill}"
-  hero-scene:
-    backgroundColor: "transparent"
-  service-art-food:
-    backgroundColor: "{colors.braai-peach}"
-    rounded: "{rounded.artwork}"
-  service-art-gifts:
-    backgroundColor: "{colors.rose-pink}"
-    rounded: "{rounded.artwork}"
-  service-art-clothing:
-    backgroundColor: "{colors.stoep-lilac}"
-    rounded: "{rounded.artwork}"
-  service-art-rides:
-    backgroundColor: "{colors.soft-leaf}"
-    rounded: "{rounded.artwork}"
-  service-row-copy:
-    textColor: "{colors.muted-plum}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.navigation}"
+  header-navigation-current:
+    backgroundColor: "{colors.apricot}"
+    textColor: "{colors.tomato-dark}"
+  shortcut:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.shortcut}"
+  shortcut-hover:
+    backgroundColor: "{colors.apricot}"
+  invitation-panel:
+    backgroundColor: "{colors.apricot}"
+    textColor: "{colors.ink}"
+  service-copy:
+    textColor: "{colors.muted}"
   story-panel:
-    backgroundColor: "{colors.rose-pink}"
-    textColor: "{colors.plum-ink}"
-    rounded: "{rounded.panel}"
-  menu-sheet:
-    backgroundColor: "{colors.warm-white}"
-    textColor: "{colors.plum-ink}"
-    rounded: "{rounded.artwork}"
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.ink}"
   booking-step:
-    backgroundColor: "{colors.plum-ink}"
-    textColor: "{colors.warm-white}"
+    backgroundColor: "{colors.pine}"
+    textColor: "{colors.cream}"
     padding: "1.15rem 0"
   booking-step-number:
-    backgroundColor: "{colors.honey}"
-    textColor: "{colors.plum-ink}"
+    backgroundColor: "{colors.butter}"
+    textColor: "{colors.ink}"
     size: "2.5rem"
+  menu-category-salads:
+    backgroundColor: "{colors.menu-slaai}"
+    textColor: "{colors.ink}"
+  menu-category-braaibroodjies:
+    backgroundColor: "{colors.menu-braai}"
+    textColor: "{colors.ink}"
+  menu-category-sweets:
+    backgroundColor: "{colors.menu-soet}"
+    textColor: "{colors.ink}"
   contact-panel:
-    backgroundColor: "{colors.rose-pink}"
-    textColor: "{colors.plum-ink}"
-    rounded: "{rounded.panel}"
+    backgroundColor: "{colors.apricot}"
+    textColor: "{colors.ink}"
 ---
 
 # Design System: Ek Like
 
 ## Overview
 
-**Creative North Star: "Stoep stories"**
+**Creative North Star: "A handmade neighbourhood invitation"**
 
-Ek Like feels like being welcomed to a Pretoria stoep. Generous headlines and screen-print-style illustration pair with practical, first-person Afrikaans. The smiling heart and hand-drawn marks give the brand a familiar face.
+Ek Like feels like a personal invitation from someone in the neighbourhood who enjoys helping. Warm paper, generous spacing, soft Fraunces headlines and painted cutouts give both pages the same welcome.
 
-“Meer tyd vir jou mense.” introduces help with errands and gatherings. Four service shortcuts, a first-person introduction and calmly spaced booking instructions make asking for help feel straightforward. A food illustration connects the catering row to the sample menu.
+“Meer tyd vir jou mense.” introduces the four services in first-person Afrikaans. The sample menu carries the same materials and tone into a page for comparing dishes and starting a catering enquiry.
 
 **Key Characteristics**
 
-- Plum ink and raspberry actions on blush paper.
-- Bold, close-set display type with easy-reading body text.
-- Rounded service illustration grounds and hand-drawn accents.
+- Warm paper, cocoa ink and tomato-red actions.
+- Soft serif headlines and practical, conversational body copy.
+- Painted cutouts, curved colour grounds and a hand-drawn ribbon.
 
 ## Colors
 
-- **Primary** uses Raspberry for filled actions, links, focus rings and the accented line of the opening headline. Deep Raspberry is its hover color.
-- **Secondary** uses Stoep Lilac for clothing art, Braai Peach for food artwork, Rose Pink for gift art, the story and contact, and Soft Leaf for ride art.
-- **Tertiary** uses Heart Coral for the smiling heart and hand-drawn booking arrow, and Honey for step markers, selection and logo rays.
-- **Neutral** uses Plum Ink for headlines, essential text and the dark booking band. Muted Plum supports body copy on light grounds. Blush Paper is the page and drawer ground. Warm White fills the location pill and sets text on dark grounds. Pale Rule separates light rows and shortcut cells, and Booking Rule separates rows on the dark band.
+- **Primary.** Tomato Red fills the main action and accents the italic hero line, brand punctuation and focus rings. Dark Tomato is the filled button hover colour and the text-link colour.
+- **Secondary.** Apricot grounds the opening and contact panels. Butter, Petal, Mint and Leaf distinguish the four service illustrations. The story uses Leaf. Pine carries the booking band with Cream headings and Leaf copy. Dusty Coral draws the ribbon.
+- **Menu.** Use the pale salad green, braaibroodjie yellow and sweets pink category grounds for the three bands.
+- **Neutral.** Warm Paper is the page and drawer ground. Cream fills shortcut buttons and the location pill and rims the dish photographs. Cocoa Ink sets key text. Muted Cocoa supports body copy. Warm Rule and Pine Rule divide content on light and dark grounds.
 
 ## Typography
 
-Bricolage Grotesque sets headlines at weight 800 with `-0.022em` tracking. Hanken Grotesk carries copy and navigation. Both use local variable fonts with `system-ui, sans-serif` fallbacks.
+Use local variable Fraunces for headings and the wordmark, with Georgia as fallback. The home headline sets its second line in Fraunces italic and Tomato Red. Hanken Grotesk sets body copy, navigation and controls, with system sans-serif fallbacks.
 
-- **Display.** The two-beat opening headline uses `clamp(2.9rem, 5.7vw, 5.25rem)` at `0.99` line height. Use `clamp(2.5rem, 5.3vw, 4.4rem)` on medium screens and `clamp(2.55rem, 9.8vw + .35rem, 5rem)` on mobile.
-- **Headline and title.** Standard section headings use `clamp(2.45rem, 5.3vw, 4.65rem)`. All four service titles use `clamp(2.05rem, 4.25vw, 3.6rem)` at `1.04` line height. The tokens record the upper bounds of these fluid roles.
-- **Body and labels.** Body starts at `1rem/1.55`, weight 400. The opening copy caps its measure at `34ch`, service copy at `42ch`, the story at `62ch`, and the menu introduction at `48ch`. Main navigation uses weight 700. Buttons and service links use weight 750 in sentence case.
+- **Display.** The homepage uses `clamp(2.7rem, 5.65vw, 5.55rem)` at `0.97` line height. At `760px` and below it uses `clamp(2.72rem, 8.5vw + .5rem, 5.4rem)`. The sample-menu title uses `clamp(3rem, 7vw, 6rem)`.
+- **Headings.** Weight 750 and `-0.035em` tracking keep section and service headings close-set. Standard section headings use `clamp(2.4rem, 5.15vw, 4.8rem)`. Service titles use `clamp(2.1rem, 4.05vw, 3.55rem)`, and dish names use `clamp(1.17rem, 1.85vw, 1.6rem)`. The tokens record the upper bounds.
+- **Body and labels.** Begin at `1rem/1.55` and weight 400. Introductory copy is capped at `38ch`, service copy at `44ch`, and dish descriptions at `28ch`. Actions and desktop navigation use weight 750 in sentence case.
 
 ## Layout
 
-Center content in a `79rem` shell with `clamp(1rem, 4vw, 3.5rem)` gutters. The hero uses `clamp(1.6rem, 3.4vw, 3rem)` vertical padding on desktop. Leave `clamp(3.75rem, 8vw, 7rem)` after the services and `clamp(3rem, 5.2vw, 4.75rem)` after the story. The story uses `clamp(1.6rem, 5vw, 4rem)` inset padding. The menu sheet uses `clamp(1.35rem, 4.3vw, 3.65rem)` padding. Contact uses `clamp(1.55rem, 5vw, 4rem)`.
+Use an `80rem` shell with `clamp(1rem, 4vw, 3.5rem)` gutters. Service rows and menu category bands cap at `70rem`. Give the service section `clamp(3.75rem, 8vw, 7.75rem)` vertical spacing and alternate art and copy across its four rows.
 
-Desktop pairs copy with art or steps, with four service shortcuts below the hero. Each service spans the content width, alternating the position of copy and image from row to row. From `761px` to `1050px`, the display headline scales down to fit the split. At `760px` and below, stack the hero copy before the art and each service’s image before its copy. The shortcut strip becomes a two-column grid, and the story and booking stack. The menu stacks its categories so each has a jump link. Dishes sit in three columns above `620px` and in one list with photos beside the text at narrower widths. At `440px` and below, tuck the homepage contact heart into the panel’s top corner.
+At `880px` and below, use the compact header with a cross-page link and drawer trigger. At `760px` and below, stack both intros copy-first and the service rows image-first. Home shortcuts become two columns. The menu keeps three compact jump links and, at `620px` and below, each dish moves from a three-column grid into a list row with the photo beside the copy. At `440px` and below, the header and actions tighten, the home contact mark tucks into the corner, and motif travel is reduced.
 
 ## Elevation & Depth
 
-Pastel grounds, thin rules and the dark booking band set the depth. The location pill uses a soft shadow over the illustration (`0 3px 12px #391a3d24`). The mobile drawer uses a translucent Plum Ink backdrop (`#391a3d75`).
+Use colour and spacing for panels. Limit local depth to warm shadows beneath the cutouts and the location pill. Service cutouts use `drop-shadow(0 10px 11px #6f371526)`, with smaller shadows in the intro art. The location pill uses `0 3px 10px #6f371519`. The drawer backdrop uses translucent Cocoa Ink.
 
 ## Shapes
 
-Use `1.75rem` corners on the story and contact panels. Service artwork and the menu sheet use `1rem` corners. Menu photographs use circular crops. Use `999px` pill corners for labelled buttons and location metadata, and circles for step numbers and the drawer close control. The brand mark pairs its rounded plum square with a coral heart, plum smile and honey rays.
+Use `clamp(1.4rem, 4vw, 3rem)` panel corners. The two apricot intros have scalloped lower edges, and the pine booking band has a paper scallop at the top. Use softly irregular shapes behind painted artwork, circles for dish photos and booking markers, and pills for buttons and the location tag. The tomato-red logo tile carries a cream heart crossed by the hand-drawn stroke.
 
 ## Components
 
-- **Buttons and text links.** The filled berry pill has Warm White text and deepens on hover. The outline pill sits directly on Blush Paper and fills with Plum Ink on hover. Both use `0.75rem 1.2rem` padding and shift `2px` down when pressed. Inline service links stay underlined and their arrows move diagonally on hover. Show a `3px` berry focus outline with `5px` offset wherever possible and inset it for service shortcuts.
-- **Hero.** Keep the host illustration centered and still on Blush Paper, with its lower edge softly faded. Position five individual motifs around the host and make the food and planning motifs the largest. Keep the Pretoria location pill at the lower right. The copy pairs a general WhatsApp enquiry with a jump link to services.
-- **Navigation.** Underline header links on hover and keyboard focus. At `760px` and below, a menu trigger opens a full-height paper drawer up to `25rem` wide. Inline links wrap when the drawer is unavailable. Include `Spyskaart` in the desktop navigation and mobile drawer. The four service shortcuts use thin rules, a berry down arrow and a Rose Pink hover ground. The sample menu has a direct link back to all services.
-- **Service rows.** Place all four rows directly on Blush Paper, pairing each service’s copy and enquiry with its illustration tile. Use Braai Peach for food, Rose Pink for gifts, Stoep Lilac for clothes, and Soft Leaf for rides. Give the catering enquiry and sample menu their own links.
-- **Story and sample menu.** Place the first-person story in a Rose Pink panel with a separate heading column on desktop. Set the menu on Warm White with a centered title and category links. Pair each category with a round food photograph and separate the dishes with fine rules. Put the price confirmation note before the dishes and the enquiry below the sheet.
-- **Booking and contact.** Use ruled rows and honey number circles on the plum booking band. Keep the confirmation step visible. The pink contact panel pairs a filled WhatsApp action and a text call link with the smiling heart.
-- **Motion.** Use `cubic-bezier(.2, .75, .2, 1)` for interactions. Color and arrow movement take `200ms`, button press `220ms`, drawer entry `280ms` and service art movement `500ms`. The hero rays draw in over `900ms` after a `200ms` delay, and the booking stroke draws in once over `1.3s` as it enters view.
-- **Hero motion.** The five motifs loop indefinitely with `ease-in-out`, staggered phases and periods from `5.8s` to `7.8s`. Food, planning, gifts and clothing sway with individual translations and rotations. The car rolls sideways and back. Start the loops paused and run them when at least 20% of the hero media is in view, the tab is visible and reduced motion is off. Keep the motifs still without JavaScript or Intersection Observer support, and honor reduced motion with instant scroll and state changes.
+- **Shared header and footer.** Pair the heart mark with the Fraunces wordmark. Desktop navigation uses an Apricot hover or current-page fill and an outlined WhatsApp action. The compact header pairs the brand, a link to the other page and the paper drawer. The ruled footer keeps the brand and Pretoria location together with a link between the pages.
+- **Actions and jumps.** Fill primary pills with Tomato Red, darken on hover and use Cocoa Ink on press. The header outline fills on hover. Use underlined Dark Tomato for text actions, and bordered Cream tiles with a red down arrow for section jumps. Keep the `3px` focus outline and `4px` offset. Booking uses Butter for focus on Pine.
+- **Invitation panels and artwork.** Both pages open with Apricot, a scalloped edge, a Butter shape and a dusty coral ribbon. The homepage keeps the host still and layers five moving cutouts around her. The sample menu reuses the catering cutout as a still illustration. Give the four services their own painted cutout, title and enquiry link.
+- **Story, booking and contact.** Use a Leaf panel for the first-person story. The Pine booking band uses ruled steps, Butter number circles and an arrow drawn as the band enters view. The Apricot contact pattern pairs a WhatsApp action and telephone link. The menu version asks for the date, number of people and dish ideas.
+- **Sample menu and imagery.** Present Slaaie, Braaibroodjies and Soetgoed in separate tinted bands. Pair each of the nine dishes with its own round image and short description. Describe the dishes as examples and state that availability and pricing are confirmed directly. Treat the food images as illustrative examples. The seven `ek-like-*.webp` cutouts have adjacent generation records. Three menu images have adjacent generation records and the six additional dish images are tracked from commit `11c5408`.
+- **Motion.** Use `cubic-bezier(.16, 1, .3, 1)` for controls. Button and jump fills use `220ms`, and text-link arrows use `250ms`. The booking arrow draws once over `850ms`. The five painted motifs loop continuously with `ease-in-out`, individual travel and staggered phases. Their periods span `6.1s` to `7.9s`. The loops run while at least 20% of hero media is visible in the active tab and the system allows motion. Use static motifs without JavaScript or Intersection Observer, and keep reduced-motion browsing instant.
 
 ## Do's and Don'ts
 
-- **Do** give the illustration, headline and first action enough space to read together.
-- **Do** keep all four services directly accessible from the shortcut strip.
-- **Do** dedicate saturated action color to meaningful links, controls and their focus states.
-- **Do** keep service-specific enquiry links and visible steps for confirming availability and cost.
-- **Don't** add raised shadows to service cards or content panels.
-- **Don't** extend continuous drift beyond the five hero motifs.
+- **Do** carry the same wordmark, paper ground, type hierarchy and invitation panels across both pages.
+- **Do** give artwork and text enough space to read together.
+- **Do** pair each pictured dish with the matching name and keep sample-menu wording near the title.
+- **Don't** present example food images as verified photographs of completed orders.
+- **Don't** extend continuous animation beyond the five home hero motifs.
