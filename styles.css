@@ -318,18 +318,28 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.6rem;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.45rem;
+  font-size: clamp(1.28rem, 4vw, 1.45rem);
   letter-spacing: -0.025em;
   color: var(--espresso);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand img {
-  width: 42px;
-  height: 42px;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
   transition: transform 0.3s ease;
+}
+
+@media (min-width: 900px) {
+  .brand img {
+    width: 42px;
+    height: 42px;
+  }
 }
 
 .brand:hover img {
@@ -401,30 +411,22 @@ p {
   display: none;
 }
 
-.header-menu-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.5rem 0.9rem;
-  border-radius: var(--radius-pill);
-  background: var(--apricot-soft);
-  color: var(--espresso);
-  font-weight: 700;
-  font-size: 0.88rem;
-}
-
 .menu-trigger {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
   min-width: 44px;
   min-height: 44px;
-  padding: 0.45rem 0.85rem;
+  padding: 0.45rem 1rem;
   border-radius: var(--radius-pill);
   background: var(--surface);
   border: 1.5px solid var(--border-medium);
+  box-shadow: var(--shadow-sm);
   font-weight: 700;
   font-size: 0.88rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 @media (min-width: 900px) {
@@ -434,7 +436,6 @@ p {
   .header-wa {
     display: inline-flex;
   }
-  .header-menu-link,
   .menu-trigger {
     display: none;
   }
@@ -1718,6 +1719,269 @@ p {
 .footer-meta {
   font-size: 0.86rem;
   color: var(--cocoa-light);
+}
+
+/* ==========================================================================
+   Mobile Polish & Zero-Clutter Responsive Refinements
+   ========================================================================== */
+
+@media (max-width: 639px) {
+  .hero {
+    padding-block: 1.5rem 2.25rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.25rem, 9.5vw, 2.85rem);
+  }
+
+  .hero-lead {
+    margin-top: 1rem;
+    font-size: 0.98rem;
+  }
+
+  .hero-actions {
+    margin-top: 1.35rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-trust {
+    margin-top: 1.25rem;
+    gap: 0.5rem 1rem;
+    font-size: 0.84rem;
+  }
+
+  /* Keep hero visual crisp and uncluttered on small screens */
+  .hero-visual {
+    padding: 0.25rem 0;
+  }
+
+  .hero-photo-frame {
+    border-radius: 26px;
+    border-width: 4px;
+  }
+
+  .sticker-berry,
+  .sticker-apricot,
+  .hero-sparkle {
+    display: none;
+  }
+
+  .sticker-sage {
+    width: 78px;
+    height: 78px;
+    top: -8px;
+    right: 6px;
+    padding: 0.35rem;
+  }
+
+  .sticker-sage .hand-note {
+    font-size: 0.95rem !important;
+  }
+
+  /* Clean 2x2 quick-jump service grid instead of ragged wrapping */
+  .quick-pills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.55rem;
+    margin-top: 1.75rem;
+  }
+
+  .quick-pill {
+    justify-content: flex-start;
+    padding: 0.65rem 0.8rem;
+    font-size: 0.82rem;
+    gap: 0.45rem;
+    border-radius: 16px;
+  }
+
+  /* Compact, scannable dish cards */
+  .section {
+    padding-block: 2.75rem;
+  }
+
+  .section-head-split .btn {
+    width: 100%;
+  }
+
+  .dish-grid {
+    gap: 1.1rem;
+  }
+
+  .dish-card {
+    padding: 0.95rem;
+  }
+
+  .dish-media {
+    padding: 0.5rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .dish-media img {
+    aspect-ratio: 4 / 3;
+  }
+
+  /* Editorial mobile layout for 4-pillar service cards */
+  .service-card {
+    padding: 1.35rem;
+    gap: 1.1rem;
+    border-radius: 26px;
+  }
+
+  .service-tags li {
+    font-size: 0.78rem;
+    padding: 0.28rem 0.65rem;
+  }
+
+  .service-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .service-actions .btn {
+    width: 100%;
+  }
+
+  .service-actions .link-arrow {
+    justify-content: center;
+  }
+
+  /* Clean Polaroid & horizontal value rows in About section */
+  .story-collage {
+    padding-bottom: 1.75rem;
+  }
+
+  .story-main-photo {
+    border-radius: 24px;
+    border-width: 4px;
+  }
+
+  .polaroid {
+    width: 126px;
+    right: 6px;
+    bottom: -10px;
+    padding: 0.42rem 0.42rem 0.65rem;
+    border-radius: 12px;
+  }
+
+  .polaroid figcaption {
+    font-size: 1rem;
+    margin-top: 0.35rem;
+  }
+
+  .story-values {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .value-tile {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 0.9rem;
+    align-items: start;
+    padding: 0.95rem 1rem;
+  }
+
+  .value-icon {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+
+  /* Compact horizontal steps */
+  .step-card {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 0.95rem;
+    align-items: start;
+    padding: 1.25rem;
+  }
+
+  .step-num {
+    grid-row: span 2;
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+    margin-bottom: 0;
+  }
+
+  .step-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.3rem;
+  }
+
+  /* Crisp FAQ & Contact Banner */
+  .faq-item {
+    padding: 0.15rem 1rem;
+  }
+
+  .faq-item summary {
+    font-size: 1.03rem;
+    padding-block: 0.95rem;
+  }
+
+  .contact-banner {
+    padding: 1.65rem 1.35rem;
+    border-radius: 26px;
+  }
+
+  .contact-banner-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-banner-actions .btn {
+    width: 100%;
+  }
+
+  /* Spyskaart hero & filter bar */
+  .menu-hero-card {
+    padding: 1.45rem;
+    border-radius: 26px;
+  }
+
+  .filter-bar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.84rem;
+    text-align: center;
+  }
+
+  /* Uncluttered floating inquiry tray on mobile */
+  .inquiry-tray {
+    border-radius: 22px;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.85rem 1rem;
+    gap: 0.65rem;
+    bottom: 0.75rem;
+  }
+
+  .inquiry-actions {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.55rem;
+  }
+
+  .inquiry-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 519px) {
+  .service-art {
+    order: -1;
+    max-width: 168px;
+    border-radius: 20px;
+  }
 }
 
 /* Subtle Scroll Reveal */
